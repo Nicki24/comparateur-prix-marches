@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="MarketScope - Stage Orion Sarl" company="Orion Sarl" webLink="" view-date="2026-09-01" view-index="0" gantt-divider-location="420" resource-divider-location="300" version="3.3.3309" locale="fr_FR">
+    <description><![CDATA[Planification du stage de fin d'études (L3, ENI) : conception et réalisation de l'application MarketScope de comparaison des prix des marchés locaux de Toliara. Stage du 07/09/2026 au 30/10/2026.]]></description>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="300" order="0"/>
+        <field id="tpd4" name="Date de début" width="80" order="1"/>
+        <field id="tpd5" name="Date de fin" width="80" order="2"/>
+        <field id="tpd6" name="Durée" width="45" order="3"/>
+        <option id="taskLabelRight" value="name"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Rôle par défaut" width="86" order="1"/>
+    </view>
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="5b43cce8499fc2b5585ef58444a0d931" name="Étude préalable" color="#2E5C8A" meeting="false" start="2026-09-07" duration="5" complete="100" thirdDate="2026-09-07" thirdDate-constraint="0" expand="true">
+            <task id="1" uid="648adba5faf3de493bfdb60d3f920b45" name="Prise de contact avec la société et cadrage du sujet" color="#2E5C8A" meeting="false" start="2026-09-07" duration="1" complete="100" thirdDate="2026-09-07" thirdDate-constraint="0" expand="true">
+                <depend id="2" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="2" uid="938e8b05b931cf18ace5186511d1de62" name="Analyse de l'existant et recueil des besoins" color="#2E5C8A" meeting="false" start="2026-09-08" duration="2" complete="100" thirdDate="2026-09-08" thirdDate-constraint="0" expand="true">
+                <depend id="3" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="3" uid="fada08e2a36a9d261174990b3172249e" name="Rédaction du cahier des charges" color="#2E5C8A" meeting="false" start="2026-09-10" duration="2" complete="100" thirdDate="2026-09-10" thirdDate-constraint="0" expand="true">
+                <depend id="5" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="4" uid="12644553fb589e27e637193a88c264d5" name="Analyse et conception" color="#2E5C8A" meeting="false" start="2026-09-14" duration="5" complete="100" thirdDate="2026-09-14" thirdDate-constraint="0" expand="true">
+            <task id="5" uid="7b8254989af70c924ed9ac7301893418" name="Modélisation des besoins (cas d'utilisation, séquences système)" color="#2E5C8A" meeting="false" start="2026-09-14" duration="2" complete="100" thirdDate="2026-09-14" thirdDate-constraint="0" expand="true">
+                <depend id="6" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="6" uid="01e15cf2237799009cdee2b18f048392" name="Modèle du domaine et conception de la base de données" color="#2E5C8A" meeting="false" start="2026-09-16" duration="1" complete="100" thirdDate="2026-09-16" thirdDate-constraint="0" expand="true">
+                <depend id="7" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="7" uid="e804a0144d79cb375b0f4f395ab22a86" name="Conception détaillée (séquences, classes, architecture)" color="#2E5C8A" meeting="false" start="2026-09-17" duration="1" complete="100" thirdDate="2026-09-17" thirdDate-constraint="0" expand="true">
+                <depend id="8" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="8" uid="7300d75ef60c66ccfe45ce182ee6914f" name="Maquettes des écrans" color="#2E5C8A" meeting="false" start="2026-09-18" duration="1" complete="100" thirdDate="2026-09-18" thirdDate-constraint="0" expand="true">
+                <depend id="10" type="2" difference="0" hardness="Strong"/>
+                <depend id="23" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="9" uid="e756e12b570426bbb5252ede63412d1a" name="Développement de l'API REST (Laravel)" color="#1F4E79" meeting="false" start="2026-09-21" duration="10" complete="100" thirdDate="2026-09-21" thirdDate-constraint="0" expand="true">
+            <task id="10" uid="eb5ea88e0b72d3cf1dce30e0120738be" name="Environnement de développement et migrations" color="#1F4E79" meeting="false" start="2026-09-21" duration="1" complete="100" thirdDate="2026-09-21" thirdDate-constraint="0" expand="true">
+                <depend id="11" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="11" uid="326f0ca6bafda3afac81dc1fae1cb7cc" name="Authentification des contributeurs (Sanctum)" color="#1F4E79" meeting="false" start="2026-09-22" duration="1" complete="100" thirdDate="2026-09-22" thirdDate-constraint="0" expand="true">
+                <depend id="12" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="12" uid="a68d87f54aaff0a44eb231b212609533" name="Gestion des marchés et des produits" color="#1F4E79" meeting="false" start="2026-09-23" duration="2" complete="100" thirdDate="2026-09-23" thirdDate-constraint="0" expand="true">
+                <depend id="13" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="13" uid="8d076d24509e7ce23d6d2e563aaa1bab" name="Saisie des relevés et règles de gestion" color="#1F4E79" meeting="false" start="2026-09-25" duration="2" complete="100" thirdDate="2026-09-25" thirdDate-constraint="0" expand="true">
+                <depend id="14" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="14" uid="9f47a0aceae5ea169edde0249e118f63" name="Comparaison, historique et détection des anomalies" color="#1F4E79" meeting="false" start="2026-09-29" duration="2" complete="100" thirdDate="2026-09-29" thirdDate-constraint="0" expand="true">
+                <depend id="15" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="15" uid="55c565800901b084a281829669e76c7e" name="Tableau de bord, export CSV et tests de l'API" color="#1F4E79" meeting="false" start="2026-10-01" duration="2" complete="100" thirdDate="2026-10-01" thirdDate-constraint="0" expand="true">
+                <depend id="17" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="16" uid="cdcbfdc6ee118b7c83fe977f4792361b" name="Développement de l'application mobile (Flutter)" color="#1F4E79" meeting="false" start="2026-10-05" duration="10" complete="100" thirdDate="2026-10-05" thirdDate-constraint="0" expand="true">
+            <task id="17" uid="298e1635565a1d01189411cd28c1aeff" name="Écrans de consultation et navigation" color="#1F4E79" meeting="false" start="2026-10-05" duration="2" complete="100" thirdDate="2026-10-05" thirdDate-constraint="0" expand="true">
+                <depend id="18" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="18" uid="59ffb266b5c859870f16faa52f4a0b68" name="Connexion, inscription et saisie de relevé" color="#1F4E79" meeting="false" start="2026-10-07" duration="2" complete="100" thirdDate="2026-10-07" thirdDate-constraint="0" expand="true">
+                <depend id="19" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="19" uid="cfed3cadbd10ddc044ed23fccedafdf7" name="Comparaison et graphiques d'évolution" color="#1F4E79" meeting="false" start="2026-10-09" duration="2" complete="100" thirdDate="2026-10-09" thirdDate-constraint="0" expand="true">
+                <depend id="20" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="20" uid="76cefa20821a23543cc75c098ab3bb8c" name="Carte des marchés et assistant IA" color="#1F4E79" meeting="false" start="2026-10-13" duration="2" complete="100" thirdDate="2026-10-13" thirdDate-constraint="0" expand="true">
+                <depend id="21" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="21" uid="2c8b13d5b749df70ddf24160c837790e" name="Espace administrateur (gestion, signalements)" color="#1F4E79" meeting="false" start="2026-10-15" duration="2" complete="100" thirdDate="2026-10-15" thirdDate-constraint="0" expand="true">
+                <depend id="25" type="2" difference="0" hardness="Strong"/>
+                <depend id="29" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="22" uid="4799d3c29183e949435ae5f1e21140a8" name="Collecte des prix sur le terrain" color="#2E7D32" meeting="false" start="2026-09-21" duration="25" complete="100" thirdDate="2026-09-21" thirdDate-constraint="0" expand="true">
+            <task id="23" uid="17704231c59efc4a8944515ebed39afa" name="Relevés de prix sur les marchés pilotes" color="#2E7D32" meeting="false" start="2026-09-21" duration="25" complete="100" thirdDate="2026-09-21" thirdDate-constraint="0" expand="true">
+            </task>
+        </task>
+        <task id="24" uid="fe629b1d20fb429e8ea625eaf82fc18b" name="Tests et déploiement" color="#1F4E79" meeting="false" start="2026-10-19" duration="5" complete="100" thirdDate="2026-10-19" thirdDate-constraint="0" expand="true">
+            <task id="25" uid="8d8b9f805a060b300270b39e90e44dfb" name="Tests unitaires et fonctionnels" color="#1F4E79" meeting="false" start="2026-10-19" duration="2" complete="100" thirdDate="2026-10-19" thirdDate-constraint="0" expand="true">
+                <depend id="26" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="26" uid="19b9186964ed0b1cd0f2d3fd0f303c3d" name="Déploiement de l'API et génération de l'APK" color="#1F4E79" meeting="false" start="2026-10-21" duration="2" complete="100" thirdDate="2026-10-21" thirdDate-constraint="0" expand="true">
+                <depend id="27" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="27" uid="470c35cb32195fef1dd9b07c4c9340e1" name="Corrections et validation" color="#1F4E79" meeting="false" start="2026-10-23" duration="1" complete="100" thirdDate="2026-10-23" thirdDate-constraint="0" expand="true">
+            </task>
+        </task>
+        <task id="28" uid="775cf1e937bdd51811c86a0620b88679" name="Rédaction du mémoire et soutenance" color="#7F6000" meeting="false" start="2026-10-19" duration="10" complete="54" thirdDate="2026-10-19" thirdDate-constraint="0" expand="true">
+            <task id="29" uid="63b9d533e41ebc73d855335d42fcd6a3" name="Rédaction du mémoire" color="#7F6000" meeting="false" start="2026-10-19" duration="9" complete="60" thirdDate="2026-10-19" thirdDate-constraint="0" expand="true">
+                <depend id="30" type="2" difference="0" hardness="Strong"/>
+            </task>
+            <task id="30" uid="b3d5d6fffcebd94f3acfc44f835e9fe3" name="Préparation de la soutenance" color="#7F6000" meeting="false" start="2026-10-30" duration="1" complete="0" thirdDate="2026-10-30" thirdDate-constraint="0" expand="true">
+                <depend id="31" type="2" difference="0" hardness="Strong"/>
+            </task>
+        </task>
+        <task id="31" uid="e8f2ea3124ed8d771c761fef656e0773" name="Fin du stage" color="#000000" meeting="true" start="2026-10-30" duration="0" complete="0" thirdDate="2026-10-30" thirdDate-constraint="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="MANAHIRA Norlande Hubert" function="Default:1" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="3" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="6" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="7" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="10" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="11" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="13" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="14" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="15" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="17" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="19" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="20" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="21" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="23" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="25" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="26" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="27" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="29" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="30" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

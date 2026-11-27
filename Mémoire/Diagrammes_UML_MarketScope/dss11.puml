@@ -1,0 +1,95 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide footbox
+skinparam maxMessageSize 220
+actor "Administrateur" as A
+participant "Système" as S
+
+ref over A, S : S'authentifier
+A -> S : 1- Ouvrir la gestion des produits
+S --> A : 2- Afficher tous les produits
+alt ajouter ou modifier
+  A -> S : 3- Saisir le nom, l'unité de mesure et la catégorie
+  activate S
+  S -> S : 3.1- Valider les données (unité obligatoire)
+  S --> A : 4- Enregistrer et afficher le produit
+  deactivate S
+else désactiver ou réactiver
+  A -> S : 5- Désactiver (ou réactiver) un produit
+  S --> A : 6- Mettre à jour le statut du produit
+else supprimer définitivement
+  A -> S : 7- Demander la suppression définitive
+  activate S
+  S -> S : 7.1- Vérifier l'absence de relevés liés
+  alt relevés liés
+    S --> A : 8- Refuser la suppression
+  else aucun relevé
+    S --> A : 9- Supprimer le produit
+  end
+  deactivate S
+else fusionner
+  A -> S : 10- Choisir le produit doublon et le produit cible
+  activate S
+  S -> S : 10.1- Transférer les relevés puis supprimer le doublon
+  S --> A : 11- Confirmer la fusion
+  deactivate S
+end
+
+@enduml

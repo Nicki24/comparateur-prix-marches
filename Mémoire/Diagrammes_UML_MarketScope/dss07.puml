@@ -1,0 +1,81 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide footbox
+skinparam maxMessageSize 220
+actor "Consommateur" as A
+participant "Système" as S
+participant "Service d'IA" as X
+
+A -> S : 1- Ouvrir l'assistant
+S --> A : 2- Afficher la zone de discussion
+A -> S : 3- Poser une question en langage naturel
+activate S
+S -> X : 3.1- Transmettre la question et les outils disponibles
+X --> S : 3.2- Demander l'exécution d'un outil (ex. comparer_prix)
+S -> S : 3.3- Exécuter l'outil en lecture seule sur la base
+S -> X : 3.4- Renvoyer le résultat de l'outil
+X --> S : 3.5- Réponse rédigée
+S --> A : 4- Afficher la réponse
+deactivate S
+alt service d'IA indisponible ou quota atteint
+  S --> A : 5- Afficher un message d'indisponibilité
+end
+
+@enduml

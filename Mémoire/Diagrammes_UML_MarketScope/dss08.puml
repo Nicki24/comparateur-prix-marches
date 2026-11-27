@@ -1,0 +1,83 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide footbox
+skinparam maxMessageSize 220
+actor "Contributeur" as A
+participant "Système" as S
+
+ref over A, S : S'authentifier
+A -> S : 1- Demander le formulaire de saisie
+S --> A : 2- Afficher les produits et les marchés actifs
+A -> S : 3- Saisir le produit, le marché, le prix,\nla date et un commentaire facultatif
+activate S
+S -> S : 3.1- Valider les données (prix > 0, date non future)
+alt relevé déjà saisi ce jour pour ce produit et ce marché
+  S --> A : 4- Afficher « Relevé déjà enregistré pour cette date »
+else données valides
+  S -> S : 4.1- Enregistrer le relevé (statut « valide »)
+  S -> S : 4.2- Comparer à la moyenne des 14 derniers jours
+  opt écart supérieur à 40 %
+    S -> S : 4.3- Passer le relevé au statut « signalé »\net créer un signalement « prix anormal »
+  end
+  S --> A : 5- Confirmer l'enregistrement et afficher le statut
+end
+deactivate S
+
+@enduml

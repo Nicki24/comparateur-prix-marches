@@ -1,0 +1,98 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide footbox
+skinparam maxMessageSize 150
+skinparam ParticipantPadding 4
+actor "Contributeur" as A
+boundary ":LoginScreen" as V
+control ":AuthService" as SV
+control ":AuthController" as C
+entity ":User" as U
+database "MySQL" as DB
+
+A -> V : 1- saisir(email, motDePasse)
+activate V
+V -> SV : 1.1- login(email, motDePasse)
+activate SV
+SV -> C : 1.2- POST /api/login
+activate C
+C -> U : 1.3- where(email)->first()
+activate U
+U -> DB : 1.4- SELECT * FROM users WHERE email = ?
+DB --> U : 1.5- ligne utilisateur
+U --> C : 1.6- utilisateur
+deactivate U
+alt mot de passe correct
+  C -> U : 1.7- createToken('auth_token')
+  U -> DB : 1.8- INSERT INTO personal_access_tokens
+  C --> SV : 1.9- 200 {user, token}
+  SV -> SV : 1.10- enregistrer le jeton\n(stockage sécurisé)
+  SV --> V : 1.11- utilisateur connecté
+  V --> A : 2- afficher l'espace contributeur
+else identifiants invalides
+  C --> SV : 2.1- 401 « Identifiants invalides »
+  SV --> V : 2.2- erreur
+  V --> A : 3- afficher le message d'erreur
+end
+deactivate C
+deactivate SV
+deactivate V
+
+@enduml

@@ -1,0 +1,86 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+
+node "Smartphone Android" as Phone {
+  package "Application MarketScope (Flutter)" {
+    component "Vues\n(écrans, widgets)" as V
+    component "Services\n(accès à l'API)" as SV
+    component "Modèles\n(objets Dart)" as MD
+  }
+}
+node "Serveur d'application (Wasmer Edge)" as Srv {
+  package "API REST (Laravel)" {
+    component "Routes et\nmiddlewares" as R
+    component "Contrôleurs" as C
+    component "Services métier" as SM
+    component "Modèles Eloquent\n(ORM)" as M
+  }
+}
+database "MySQL" as DB
+V --> SV
+SV --> MD
+SV --> R : HTTPS / JSON\n(jeton Bearer)
+R --> C
+C --> SM
+C --> M
+SM --> M
+M --> DB : SQL
+
+@enduml

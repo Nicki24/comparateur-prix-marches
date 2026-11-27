@@ -1,0 +1,5229 @@
+[
+ {
+  "slide": 1,
+  "notes": "Diapo affichée pendant l’installation du jury, avant de commencer.",
+  "shapes": [
+   {
+    "name": "Shape 0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Text 1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Veuillez éteindre ou mettre en silencieux votre téléphone, s’il vous plaît"
+     ]
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Merci de votre compréhension"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 2,
+  "notes": "Je vous remercie de m’avoir donné la parole.\nMonsieur le Président du jury, Mesdames et Messieurs les membres du jury, chers invités, bonjour.\nC’est un honneur pour moi de vous présenter le travail réalisé pendant mon stage au sein de la société Orion Sarl, intitulé : « Conception et réalisation d’une application mobile de comparaison des prix des produits essentiels sur les marchés locaux de Toliara ». L’application s’appelle MarketScope.",
+  "shapes": [
+   {
+    "name": "Shape 0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Image 1",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Image 2",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Text 1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "UNIVERSITÉ DE FIANARANTSOA"
+     ],
+     [
+      "ÉCOLE NATIONALE D’INFORMATIQUE"
+     ]
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MÉMOIRE DE FIN D’ÉTUDES POUR L’OBTENTION DU DIPLÔME DE LICENCE PROFESSIONNELLE"
+     ]
+    ]
+   },
+   {
+    "name": "Text 3",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Mention Informatique · Parcours Informatique Générale"
+     ]
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Conception et réalisation d’une application mobile de comparaison des prix des produits essentiels sur les marchés locaux de Toliara"
+     ]
+    ]
+   },
+   {
+    "name": "Image 3",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Text 5",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MarketScope"
+     ]
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Présenté par : ",
+      "Monsieur MANAHIRA Norlande Hubert"
+     ],
+     [
+      "Encadreur pédagogique : ",
+      "……………………"
+     ],
+     [
+      "Encadreur professionnel : ",
+      "……………………"
+     ]
+    ]
+   },
+   {
+    "name": "Text 7",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Année universitaire 2025-2026"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 3,
+  "notes": "Avant tout, je rends grâce à Dieu pour la santé et la force qu’Il m’a données tout au long de ce travail.\n(clic) Je remercie Monsieur le Président de l’Université de Fianarantsoa, pour avoir autorisé cette soutenance,\n(clic) Monsieur MAHATODY Thomas, Professeur, Directeur de l’École Nationale d’Informatique, pour la qualité de la formation,\n(clic) le Docteur ANDRIAMIARISON Mandaniaina Précieux, Gérant d’Orion Sarl, pour son accueil et sa confiance,\n(clic) Monsieur RALAIVAO Jean Christian, Responsable de la Mention Informatique, et Monsieur RAZAFINDRAMONJA Clément Aubert, Responsable du parcours,\n(clic) mes encadreurs pédagogique et professionnel, pour leurs conseils et leur disponibilité,\n(clic) ainsi que les membres du jury, pour l’honneur qu’ils me font en évaluant ce travail, et enfin ma famille et mes proches pour leur soutien.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Remerciements"
+     ]
+    ]
+   },
+   {
+    "name": "r0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Dieu Tout-Puissant"
+     ]
+    ]
+   },
+   {
+    "name": "r1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Le Président de l’Université de Fianarantsoa"
+     ]
+    ]
+   },
+   {
+    "name": "r2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "M. MAHATODY Thomas, Professeur, Directeur de l’ENI"
+     ]
+    ]
+   },
+   {
+    "name": "r3_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r3_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r3_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Dr ANDRIAMIARISON Mandaniaina Précieux, Gérant d’Orion Sarl"
+     ]
+    ]
+   },
+   {
+    "name": "r4_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r4_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r4_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "M. RALAIVAO Jean Christian et M. RAZAFINDRAMONJA Clément Aubert"
+     ]
+    ]
+   },
+   {
+    "name": "r5_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r5_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r5_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Mes encadreurs pédagogique et professionnel"
+     ]
+    ]
+   },
+   {
+    "name": "r6_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r6_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "r6_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Les membres du jury, ma famille et mes proches"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 4,
+  "notes": "Voici le plan de cette présentation.\n(clic) Je commencerai par les présentations : l’École, la société d’accueil et le projet,\n(clic) puis l’analyse et la conception de l’application,\n(clic) et enfin sa réalisation, suivie d’une démonstration.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Plan de la présentation"
+     ]
+    ]
+   },
+   {
+    "name": "!!hl",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!n0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "!!t0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PRÉSENTATIONS"
+     ]
+    ]
+   },
+   {
+    "name": "!!s0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ENI · Orion Sarl · Description du projet"
+     ]
+    ]
+   },
+   {
+    "name": "!!n1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "!!t1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ANALYSE ET CONCEPTION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Analyse préalable · Analyse conceptuelle · Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "!!n2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "!!t2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "RÉALISATION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Outils · Règles métier · Code · Tests · Démonstration"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 5,
+  "notes": "Commençons par la première partie : les présentations.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Plan de la présentation"
+     ]
+    ]
+   },
+   {
+    "name": "!!hl",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!n0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "!!t0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PRÉSENTATIONS"
+     ]
+    ]
+   },
+   {
+    "name": "!!s0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ENI · Orion Sarl · Description du projet"
+     ]
+    ]
+   },
+   {
+    "name": "!!n1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "!!t1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ANALYSE ET CONCEPTION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Analyse préalable · Analyse conceptuelle · Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "!!n2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "!!t2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "RÉALISATION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Outils · Règles métier · Code · Tests · Démonstration"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 6,
+  "notes": "L’École Nationale d’Informatique est un établissement de l’Université de Fianarantsoa, créé par décret le 24 mai 1983 et situé à Tanambao.\n(clic) Elle fonctionne selon le système LMD et délivre la Licence professionnelle et le Master. Le recrutement se fait par concours national.\n(clic) Elle compte aujourd’hui trois mentions — Informatique, Intelligence Artificielle et Expertise Digitale — et sept parcours. Depuis 2026, le parcours Informatique Générale, le mien, est devenu Ingénierie des Systèmes d’Information Intégrés.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Présentation de l’ENI"
+     ]
+    ]
+   },
+   {
+    "name": "st0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "st0_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1983"
+     ]
+    ]
+   },
+   {
+    "name": "st0_l",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Création par décret"
+     ],
+     [
+      "le 24 mai 1983"
+     ]
+    ]
+   },
+   {
+    "name": "st1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "st1_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "LMD"
+     ]
+    ]
+   },
+   {
+    "name": "st1_l",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Licence (Bac+3)"
+     ],
+     [
+      "Master (Bac+5)"
+     ]
+    ]
+   },
+   {
+    "name": "st2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "st2_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "st2_l",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "mentions :"
+     ],
+     [
+      "Informatique, IA,"
+     ],
+     [
+      "Expertise Digitale"
+     ]
+    ]
+   },
+   {
+    "name": "st3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "st3_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "7"
+     ]
+    ]
+   },
+   {
+    "name": "st3_l",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "parcours, dont"
+     ],
+     [
+      "ISII (ex-Informatique"
+     ],
+     [
+      "Générale)"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 13",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 14",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Adresse : ",
+      "ENI Tanambao, BP 1487, Fianarantsoa 301"
+     ],
+     [
+      "Contact : ",
+      "eni@eni.mg · www.eni.mg"
+     ],
+     [
+      "Admission : ",
+      "concours national en première année"
+     ],
+     [
+      "Formation : ",
+      "théorique et pratique, stages en entreprise chaque année"
+     ]
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 7,
+  "notes": "Voici l’organigramme de l’École : le Conseil d’École, la Direction, le Conseil Scientifique et le Collège des Enseignants, puis le Secrétariat principal et les trois mentions avec leurs parcours.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Organigramme de l’ENI"
+     ]
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 8,
+  "notes": "Mon stage s’est déroulé au sein d’Orion Sarl, une Très Petite Entreprise fondée en 2020 et dirigée par le Docteur ANDRIAMIARISON Mandaniaina Précieux. Elle est située Rue Flayelle, à Toliara Centre.\n(clic) Elle s’organise autour de trois services : le Bâtiment et les Travaux Publics, les services numériques — dans lesquels s’inscrit mon projet — et l’achat et la vente de produits et de matériels.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Société d’accueil : Orion Sarl"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Très Petite Entreprise (SARL)"
+     ],
+     [
+      "Fondée en 2020"
+     ],
+     [
+      "Gérant : Dr ANDRIAMIARISON Mandaniaina Précieux"
+     ],
+     [
+      "Rue Flayelle, Toliara Centre · BP 601"
+     ]
+    ]
+   },
+   {
+    "name": "sv0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sv0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sv0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sv0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Bâtiments et Travaux Publics"
+     ]
+    ]
+   },
+   {
+    "name": "sv0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Conception de bâtiments, maintenance routière"
+     ]
+    ]
+   },
+   {
+    "name": "sv1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sv1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sv1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sv1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Services numériques"
+     ]
+    ]
+   },
+   {
+    "name": "sv1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Sites web et applications, maintenance, transformation numérique — cadre du stage"
+     ]
+    ]
+   },
+   {
+    "name": "sv2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sv2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sv2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sv2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Achats et ventes"
+     ]
+    ]
+   },
+   {
+    "name": "sv2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Produits et matériels pour le BTP, l’informatique et d’autres domaines"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 9,
+  "notes": "À Toliara, le prix d’un même produit essentiel — riz, huile, sucre — varie d’un marché à l’autre et d’un jour à l’autre.\n(clic) Or ces prix ne sont centralisés nulle part, aucun historique n’est conservé, et un prix rapporté de bouche-à-oreille n’a ni date ni source fiable.\n(clic) D’où la problématique : comment collecter, centraliser et comparer de manière fiable ces prix, afin d’aider les consommateurs à identifier les marchés les plus avantageux ?",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Contexte et problématique"
+     ]
+    ]
+   },
+   {
+    "name": "Text 1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Sur les marchés de Toliara, le prix d’un même produit essentiel change d’un marché à l’autre et d’un jour à l’autre."
+     ]
+    ]
+   },
+   {
+    "name": "pb0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pb0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pb0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pb0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Aucune centralisation"
+     ]
+    ]
+   },
+   {
+    "name": "pb0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Chaque prix reste connu de celui qui l’a vu"
+     ]
+    ]
+   },
+   {
+    "name": "pb1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pb1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pb1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pb1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Aucun historique"
+     ]
+    ]
+   },
+   {
+    "name": "pb1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Impossible de savoir si un prix monte ou baisse"
+     ]
+    ]
+   },
+   {
+    "name": "pb2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pb2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pb2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pb2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Aucune fiabilité"
+     ]
+    ]
+   },
+   {
+    "name": "pb2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Pas de date, de source ni d’unité claire"
+     ]
+    ]
+   },
+   {
+    "name": "q",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "q_l",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PROBLÉMATIQUE"
+     ]
+    ]
+   },
+   {
+    "name": "q_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Comment collecter, centraliser et comparer de manière fiable les prix des produits essentiels sur plusieurs marchés locaux, afin d’aider les consommateurs à identifier les marchés les plus avantageux ?"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 10,
+  "notes": "L’objectif est de concevoir et réaliser une application qui collecte, historise et compare les prix des produits essentiels par produit, par marché et par date.\n(clic) Concrètement, l’application doit permettre de gérer les marchés et les produits, de saisir un relevé de prix, de comparer les prix entre marchés, de suivre leur évolution sur un graphique, de détecter les prix anormaux ou trop anciens, et d’offrir un tableau de bord avec un export des données.\n(clic) Côté qualité, elle doit être simple à utiliser, rapide, sécurisée et en français.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Objectif et besoins"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Objectif : ",
+      "collecter, historiser et comparer les prix des produits essentiels par produit, par marché et par date."
+     ]
+    ]
+   },
+   {
+    "name": "nd0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "nd0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Gérer marchés et produits"
+     ]
+    ]
+   },
+   {
+    "name": "nd1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "nd1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Saisir un relevé de prix"
+     ]
+    ]
+   },
+   {
+    "name": "nd2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "nd2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Comparer les prix entre marchés"
+     ]
+    ]
+   },
+   {
+    "name": "nd3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd3_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd3_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "nd3_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Suivre l’évolution des prix"
+     ]
+    ]
+   },
+   {
+    "name": "nd4",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd4_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd4_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "nd4_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Détecter les prix anormaux et obsolètes"
+     ]
+    ]
+   },
+   {
+    "name": "nd5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd5_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nd5_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "nd5_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Tableau de bord et export CSV"
+     ]
+    ]
+   },
+   {
+    "name": "nf",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "nf_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Besoins non fonctionnels : ",
+      "simple et accessible · réponse en moins de 2 secondes · sécurisée · Android en priorité · interface en français"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 11,
+  "notes": "Pour réaliser le projet, j’ai travaillé seul comme concepteur et développeur, avec l’appui de mes encadreurs.\n(clic) Côté matériel : un ordinateur portable ASUS X556UQ, avec un processeur Intel Core i7, 12 Go de mémoire, sous Windows 11, et un smartphone TECNO SPARK 10 sous Android 13 pour les tests.\n(clic) Côté logiciel : Visual Studio Code, Flutter et Laravel, MySQL, Git et GitHub, PlantUML pour les diagrammes et GanttProject pour la planification.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Moyens utilisés"
+     ]
+    ]
+   },
+   {
+    "name": "hw0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "hw0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "hw0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "hw0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Ordinateur ASUS X556UQ"
+     ]
+    ]
+   },
+   {
+    "name": "hw0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Intel Core i7-6500U · 12 Go RAM · 1,13 To · Windows 11"
+     ]
+    ]
+   },
+   {
+    "name": "hw1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "hw1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "hw1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "hw1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Smartphone TECNO SPARK 10"
+     ]
+    ]
+   },
+   {
+    "name": "hw1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Helio G37 · 8 Go RAM · 128 Go · Android 13"
+     ]
+    ]
+   },
+   {
+    "name": "hum",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "hum_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Moyens humains"
+     ],
+     [
+      "Un stagiaire concepteur et développeur full-stack, un encadreur pédagogique et un encadreur professionnel."
+     ]
+    ]
+   },
+   {
+    "name": "Text 11",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Logiciels"
+     ]
+    ]
+   },
+   {
+    "name": "sw0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Visual Studio Code"
+     ],
+     [
+      "Éditeur de code"
+     ]
+    ]
+   },
+   {
+    "name": "sw1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Flutter 3.32 · Dart"
+     ],
+     [
+      "Application mobile"
+     ]
+    ]
+   },
+   {
+    "name": "sw2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Laravel 13 · PHP 8.3"
+     ],
+     [
+      "API REST"
+     ]
+    ]
+   },
+   {
+    "name": "sw3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw3_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw3_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MySQL 8"
+     ],
+     [
+      "Base de données"
+     ]
+    ]
+   },
+   {
+    "name": "sw4",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw4_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw4_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Git et GitHub"
+     ],
+     [
+      "Versions du code"
+     ]
+    ]
+   },
+   {
+    "name": "sw5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw5_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw5_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PlantUML"
+     ],
+     [
+      "Diagrammes UML"
+     ]
+    ]
+   },
+   {
+    "name": "sw6",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw6_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw6_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "GanttProject 3.3"
+     ],
+     [
+      "Planification"
+     ]
+    ]
+   },
+   {
+    "name": "sw7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "sw7_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "sw7_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Windows 11"
+     ],
+     [
+      "Système d’exploitation"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 12,
+  "notes": "Le stage s’est déroulé sur huit semaines, du 7 septembre au 30 octobre 2026. Le planning a été construit avec GanttProject : l’étude préalable, puis l’analyse et la conception, le développement de l’API Laravel, puis de l’application Flutter, les tests et le déploiement, et enfin la rédaction.\nPoint important : la collecte des prix sur le terrain a commencé dès la troisième semaine, en parallèle du développement, pour disposer d’un historique suffisant.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Chronogramme de travail"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Shape 2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 3",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S1  ",
+      "Étude préalable"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 4",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 5",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S2  ",
+      "Analyse et conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 6",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 7",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S3-S4  ",
+      "API REST Laravel"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 8",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 9",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S5-S6  ",
+      "Application Flutter"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 10",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 11",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S3-S7  ",
+      "Collecte terrain"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 12",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 13",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S7  ",
+      "Tests et déploiement"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 14",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 15",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "S7-S8  ",
+      "Rédaction"
+     ]
+    ]
+   },
+   {
+    "name": "Text 16",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Du 07/09/2026 au 30/10/2026"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 13,
+  "notes": "Passons maintenant à la deuxième partie : l’analyse et la conception.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Plan de la présentation"
+     ]
+    ]
+   },
+   {
+    "name": "!!hl",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!n0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "!!t0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PRÉSENTATIONS"
+     ]
+    ]
+   },
+   {
+    "name": "!!s0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ENI · Orion Sarl · Description du projet"
+     ]
+    ]
+   },
+   {
+    "name": "!!n1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "!!t1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ANALYSE ET CONCEPTION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Analyse préalable · Analyse conceptuelle · Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "!!n2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "!!t2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "RÉALISATION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Outils · Règles métier · Code · Tests · Démonstration"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 14,
+  "notes": "Voyons d’abord comment les choses se passent aujourd’hui.\n(clic) Le consommateur doit se déplacer d’un marché à l’autre pour comparer lui-même les prix.\n(clic) Sinon, l’information lui parvient de façon informelle : de bouche-à-oreille, par téléphone ou sur les réseaux sociaux.\n(clic) Résultat : rien n’est centralisé, rien n’est conservé, et il est impossible de suivre l’évolution d’un prix.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Analyse de l’existant"
+     ]
+    ]
+   },
+   {
+    "name": "cons_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "cons_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "cons_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Consommateur"
+     ]
+    ]
+   },
+   {
+    "name": "mk0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "mk0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "mk0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Marché A"
+     ],
+     [
+      "? Ar / kg"
+     ]
+    ]
+   },
+   {
+    "name": "ar0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "mk1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "mk1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "mk1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Marché B"
+     ],
+     [
+      "? Ar / kg"
+     ]
+    ]
+   },
+   {
+    "name": "ar1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "mk2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "mk2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "mk2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Marché C"
+     ],
+     [
+      "? Ar / kg"
+     ]
+    ]
+   },
+   {
+    "name": "ar2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ar_l",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "se déplace pour comparer"
+     ]
+    ]
+   },
+   {
+    "name": "inf",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "inf_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Information informelle"
+     ]
+    ]
+   },
+   {
+    "name": "inf0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "inf0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Bouche-à-oreille"
+     ]
+    ]
+   },
+   {
+    "name": "inf1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "inf1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Appels et messages"
+     ]
+    ]
+   },
+   {
+    "name": "inf2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "inf2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Réseaux sociaux"
+     ]
+    ]
+   },
+   {
+    "name": "ar_inf",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rs0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rs0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Pas de centralisation"
+     ]
+    ]
+   },
+   {
+    "name": "rs1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rs1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Pas d’historique"
+     ]
+    ]
+   },
+   {
+    "name": "rs2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rs2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Fiabilité incertaine"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 15,
+  "notes": "Face à ces faiblesses, trois solutions ont été envisagées.\n(clic) La première : un tableau partagé associé à un groupe sur un réseau social. Rapide et gratuit, mais sans aucun contrôle : n’importe qui peut modifier n’importe quoi.\n(clic) La deuxième : un site web. Les données sont centralisées, mais un site est peu pratique pour saisir un prix au milieu d’un marché.\n(clic) La troisième : une application mobile reliée à une API REST, qui permet une saisie rapide sur le terrain, avec des règles vérifiées par le serveur.\n(clic) C’est cette troisième solution qui a été retenue.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Critique de l’existant et solutions proposées"
+     ]
+    ]
+   },
+   {
+    "name": "so0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "so0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "so0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "so0_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Solution 1"
+     ]
+    ]
+   },
+   {
+    "name": "so0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Tableau partagé + groupe sur un réseau social"
+     ]
+    ]
+   },
+   {
+    "name": "so0_p",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "+ Immédiat et gratuit"
+     ],
+     [
+      "− Aucun contrôle, pas de comparaison automatique"
+     ]
+    ]
+   },
+   {
+    "name": "so1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "so1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "so1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "so1_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Solution 2"
+     ]
+    ]
+   },
+   {
+    "name": "so1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Site web avec base de données"
+     ]
+    ]
+   },
+   {
+    "name": "so1_p",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "+ Données centralisées"
+     ],
+     [
+      "− Peu pratique pour saisir sur le terrain"
+     ]
+    ]
+   },
+   {
+    "name": "so2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "so2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "so2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "so2_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Solution 3"
+     ]
+    ]
+   },
+   {
+    "name": "so2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Application mobile Flutter + API REST Laravel"
+     ]
+    ]
+   },
+   {
+    "name": "so2_p",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "+ Saisie terrain et règles vérifiées par le serveur"
+     ],
+     [
+      "− Développement plus long"
+     ]
+    ]
+   },
+   {
+    "name": "best",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "best_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "✓ Solution retenue"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 16,
+  "notes": "Pour mettre en œuvre cette solution, j’ai comparé plusieurs technologies.\n(clic) Flutter pour l’application : un seul code, une interface fluide et des bibliothèques prêtes pour les graphiques, la carte et le stockage sécurisé.\n(clic) Laravel pour l’API : validation, authentification par jetons, tâches planifiées et tests sont déjà intégrés, ce qui permet de se concentrer sur les règles métier.\n(clic) MySQL, car les données sont fortement liées : les clés étrangères et la contrainte d’unicité traduisent directement les règles de gestion.\n(clic) Et enfin, la méthode 2TUP avec le langage UML, adaptée à une conception orientée objet.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conception avant-projet : choix techniques"
+     ]
+    ]
+   },
+   {
+    "name": "ch0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "ch0_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Flutter"
+     ]
+    ]
+   },
+   {
+    "name": "ch0_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Application mobile"
+     ]
+    ]
+   },
+   {
+    "name": "ch0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Un seul code, interface fluide, paquets prêts : graphiques, carte, stockage sécurisé"
+     ]
+    ]
+   },
+   {
+    "name": "ch1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "ch1_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Laravel"
+     ]
+    ]
+   },
+   {
+    "name": "ch1_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "API REST"
+     ]
+    ]
+   },
+   {
+    "name": "ch1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Validation, ORM, jetons Sanctum, tâches planifiées et tests intégrés"
+     ]
+    ]
+   },
+   {
+    "name": "ch2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "ch2_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MySQL"
+     ]
+    ]
+   },
+   {
+    "name": "ch2_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Base de données"
+     ]
+    ]
+   },
+   {
+    "name": "ch2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Données liées : clés étrangères et contrainte d’unicité = règles de gestion"
+     ]
+    ]
+   },
+   {
+    "name": "ch3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch3_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ch3_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "ch3_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2TUP + UML"
+     ]
+    ]
+   },
+   {
+    "name": "ch3_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Méthode de conception"
+     ]
+    ]
+   },
+   {
+    "name": "ch3_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Approche objet, besoins fonctionnels et techniques séparés"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 17,
+  "notes": "La méthode 2TUP organise le développement en forme de Y.\n(clic) La branche gauche, fonctionnelle, répond à la question « que doit faire le système ? » : capture des besoins fonctionnels, puis analyse.\n(clic) La branche droite, technique, répond à « avec quoi ? » : capture des besoins techniques, puis conception générique.\n(clic) Les deux branches se rejoignent dans la branche centrale : conception préliminaire, conception détaillée, codage et tests, puis recette.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Méthode 2TUP : le processus en Y"
+     ]
+    ]
+   },
+   {
+    "name": "l0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "l0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Contraintes fonctionnelles"
+     ]
+    ]
+   },
+   {
+    "name": "l1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "l1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Capture des besoins fonctionnels"
+     ]
+    ]
+   },
+   {
+    "name": "l2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "l2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Analyse"
+     ]
+    ]
+   },
+   {
+    "name": "r0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Contraintes techniques"
+     ]
+    ]
+   },
+   {
+    "name": "r1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Capture des besoins techniques"
+     ]
+    ]
+   },
+   {
+    "name": "r2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "r2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Conception générique"
+     ]
+    ]
+   },
+   {
+    "name": "c0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "c0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Conception préliminaire"
+     ]
+    ]
+   },
+   {
+    "name": "c1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "c1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "c2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "c2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Codage, tests et recette"
+     ]
+    ]
+   },
+   {
+    "name": "la1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "la2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ra1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ra2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "lm",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rm",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "lb",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Branche fonctionnelle"
+     ],
+     [
+      "« Que doit faire le système ? »"
+     ]
+    ]
+   },
+   {
+    "name": "rb",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Branche technique"
+     ],
+     [
+      "« Avec quoi le réaliser ? »"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 18,
+  "notes": "L’analyse conceptuelle commence par le diagramme de cas d’utilisation, qui répond à la question « qui peut faire quoi ? ».\nOn y trouve trois acteurs principaux : le Consommateur, qui consulte sans compte ; le Contributeur, qui saisit des relevés ; et l’Administrateur, qui gère les marchés, les produits et les signalements. Chacun hérite des droits du précédent, d’où la flèche de généralisation.\nLes treize cas d’utilisation sont regroupés en trois paquetages : Consultation, Contribution et Administration. Les cas de contribution et d’administration incluent obligatoirement l’authentification.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Analyse conceptuelle"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Cas d’utilisation"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Modèle du domaine"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 19,
+  "notes": "Chaque cas d’utilisation est décrit textuellement, puis illustré par un diagramme de séquence système. Voici celui du cas central : « Saisir un relevé de prix ».\nLe système y est vu comme une boîte noire. Après l’authentification, le contributeur saisit le produit, le marché, le prix et la date. Le système valide les données ; si un relevé existe déjà ce jour-là, il le refuse ; sinon il l’enregistre, le compare à la moyenne des 14 derniers jours et le signale si l’écart dépasse 40 %.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Analyse conceptuelle"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Cas d’utilisation"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Modèle du domaine"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Shape 8",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 9",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Exemple : ",
+      "« Saisir un relevé de prix », le cas central de l’application"
+     ],
+     [
+      "alt / opt : ",
+      "doublon refusé, prix anormal signalé"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 20,
+  "notes": "Le modèle du domaine représente les concepts métier et leurs liens, sans aucune méthode.\nLe RelevéPrix est le concept central : il relie un utilisateur, un marché et un produit, et peut faire l’objet de signalements lorsqu’une anomalie est détectée.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Analyse conceptuelle"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Cas d’utilisation"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Modèle du domaine"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Shape 8",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 9",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Concept central"
+     ],
+     [
+      "Le RelevéPrix relie un utilisateur, un marché et un produit, et peut recevoir des signalements."
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 21,
+  "notes": "Passons à la conception détaillée. MarketScope repose sur une architecture client-serveur en trois couches.\n(clic) La couche présentation : l’application Flutter sur le smartphone, avec ses écrans, ses services et ses modèles.\n(clic) Elle communique uniquement avec l’API REST Laravel, en HTTPS et en JSON, avec un jeton d’authentification. Côté serveur, la requête passe par les routes et les middlewares, puis les contrôleurs, les services métier et les modèles Eloquent : c’est le modèle MVC.\n(clic) La couche données : la base MySQL, à laquelle seul le serveur accède.\n(clic) Enfin, deux services externes : OpenStreetMap pour la carte, et le service d’IA, appelé uniquement par le serveur pour que les clés restent secrètes.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conception détaillée : architecture du système"
+     ]
+    ]
+   },
+   {
+    "name": "ph",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ph_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "ph_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Application Flutter"
+     ],
+     [
+      "(smartphone Android)"
+     ]
+    ]
+   },
+   {
+    "name": "phl0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "phl0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Écrans (widgets)"
+     ]
+    ]
+   },
+   {
+    "name": "phl1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "phl1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Services"
+     ]
+    ]
+   },
+   {
+    "name": "phl2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "phl2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Modèles"
+     ]
+    ]
+   },
+   {
+    "name": "a1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "a1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "HTTPS · JSON"
+     ],
+     [
+      "jeton Bearer"
+     ]
+    ]
+   },
+   {
+    "name": "api",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "api_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "api_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "API REST Laravel"
+     ],
+     [
+      "(Wasmer Edge)"
+     ]
+    ]
+   },
+   {
+    "name": "apl0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "apl0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Routes et middlewares"
+     ]
+    ]
+   },
+   {
+    "name": "apl1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "apl1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Contrôleurs"
+     ]
+    ]
+   },
+   {
+    "name": "apl2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "apl2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Services métier"
+     ]
+    ]
+   },
+   {
+    "name": "apl3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "apl3_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Modèles Eloquent"
+     ]
+    ]
+   },
+   {
+    "name": "a2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "a2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "SQL"
+     ]
+    ]
+   },
+   {
+    "name": "db",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "db_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MySQL 8"
+     ]
+    ]
+   },
+   {
+    "name": "osm",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "osm_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "↕ OpenStreetMap (carte)"
+     ]
+    ]
+   },
+   {
+    "name": "ia",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ia_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "↕ Service d’IA (Gemini / OpenRouter)"
+     ]
+    ]
+   },
+   {
+    "name": "lab1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Couche présentation"
+     ]
+    ]
+   },
+   {
+    "name": "lab2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Couche métier"
+     ]
+    ]
+   },
+   {
+    "name": "lab3",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Couche données"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 22,
+  "notes": "Voici le diagramme de séquence de conception du même cas « Saisir un relevé de prix ». Cette fois, on ouvre la boîte noire : l’écran Flutter appelle le service ReleveService, qui envoie la requête au contrôleur ReleveController. Celui-ci vérifie le doublon, enregistre le relevé, puis confie la détection d’anomalie au service AnomalieDetectionService, qui peut créer un signalement.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Architecture du système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Classes de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 8",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Paquetages"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 9",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 10",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Déploiement"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 11",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Shape 12",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 13",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Dialogue"
+     ],
+     [
+      "l’écran Flutter"
+     ],
+     [
+      "Contrôle"
+     ],
+     [
+      "services Flutter, contrôleur et service Laravel"
+     ],
+     [
+      "Entité"
+     ],
+     [
+      "modèles RelevePrix et Signalement"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 23,
+  "notes": "Le diagramme de classes de conception global réunit toutes les classes : les entités au centre, avec RelevePrix comme pivot, les services métier — détection des anomalies, gestion du référentiel, assistant — et les contrôleurs de l’API.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Architecture du système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Classes de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 8",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Paquetages"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 9",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 10",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Déploiement"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 11",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 24,
+  "notes": "Le diagramme de paquetages montre l’organisation du code : à gauche l’application Flutter, avec les écrans qui utilisent les services et les modèles ; à droite l’API Laravel, avec les routes, les contrôleurs, les services, les modèles et la base de données. Les services Flutter utilisent les routes de l’API via HTTPS.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Architecture du système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Classes de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 8",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Paquetages"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 9",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 10",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Déploiement"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 11",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Shape 12",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 13",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "«import»"
+     ],
+     [
+      "utilise les éléments d’un autre paquetage"
+     ],
+     [
+      "«use»"
+     ],
+     [
+      "les services Flutter appellent les routes de l’API en HTTPS"
+     ],
+     [
+      "«access»"
+     ],
+     [
+      "les modèles accèdent à la base"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 25,
+  "notes": "Enfin, le diagramme de déploiement : l’APK MarketScope s’installe sur le smartphone Android ; l’API Laravel s’exécute avec PHP 8.3 sur Wasmer Edge, avec la base MySQL. Le téléphone récupère la carte auprès d’OpenStreetMap, et seul le serveur communique avec le service d’IA.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Architecture du système"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Séquence de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 6",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Classes de conception"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 7",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 8",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Paquetages"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 9",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 10",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Déploiement"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 11",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "diagramme",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Shape 12",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 13",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3 nœuds principaux"
+     ],
+     [
+      "Smartphone Android (APK), serveur Wasmer Edge (PHP 8.3 + MySQL 8)"
+     ],
+     [
+      "Services externes"
+     ],
+     [
+      "OpenStreetMap et service d’IA, ce dernier appelé uniquement par le serveur"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 26,
+  "notes": "Nous arrivons maintenant à la troisième partie : la réalisation.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Plan de la présentation"
+     ]
+    ]
+   },
+   {
+    "name": "!!hl",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!n0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "!!t0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PRÉSENTATIONS"
+     ]
+    ]
+   },
+   {
+    "name": "!!s0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ENI · Orion Sarl · Description du projet"
+     ]
+    ]
+   },
+   {
+    "name": "!!n1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "!!t1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "ANALYSE ET CONCEPTION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Analyse préalable · Analyse conceptuelle · Conception détaillée"
+     ]
+    ]
+   },
+   {
+    "name": "!!n2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "!!nt2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "!!t2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "RÉALISATION"
+     ]
+    ]
+   },
+   {
+    "name": "!!s2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Outils · Règles métier · Code · Tests · Démonstration"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 27,
+  "notes": "Pour réaliser l’application, j’ai d’abord mis en place l’environnement de développement.\n(clic) J’ai installé Visual Studio Code et ses extensions, PHP et Composer pour Laravel, le serveur MySQL, le SDK Flutter avec le SDK Android, Git pour les versions du code, PlantUML pour les diagrammes et GanttProject pour le planning.\n(clic) J’ai ensuite créé les deux projets : l’API avec composer create-project et php artisan install:api, et l’application avec flutter create, le tout publié sur GitHub.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Mise en place de l’environnement"
+     ]
+    ]
+   },
+   {
+    "name": "tl0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Visual Studio Code"
+     ]
+    ]
+   },
+   {
+    "name": "tl0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "+ extensions Flutter, Dart, PHP, PlantUML"
+     ]
+    ]
+   },
+   {
+    "name": "tl1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PHP 8.3 + Composer"
+     ]
+    ]
+   },
+   {
+    "name": "tl1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Exécution et dépendances de Laravel"
+     ]
+    ]
+   },
+   {
+    "name": "tl2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MySQL 8"
+     ]
+    ]
+   },
+   {
+    "name": "tl2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Bases comparateur_prix et _test"
+     ]
+    ]
+   },
+   {
+    "name": "tl3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl3_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl3_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Flutter + SDK Android"
+     ]
+    ]
+   },
+   {
+    "name": "tl3_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Vérifié avec flutter doctor"
+     ]
+    ]
+   },
+   {
+    "name": "tl4",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl4_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl4_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Git et GitHub"
+     ]
+    ]
+   },
+   {
+    "name": "tl4_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Dépôt Nicki24/comparateur-prix-marches"
+     ]
+    ]
+   },
+   {
+    "name": "tl5",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl5_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl5_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PlantUML"
+     ]
+    ]
+   },
+   {
+    "name": "tl5_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Diagrammes UML en texte"
+     ]
+    ]
+   },
+   {
+    "name": "tl6",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "tl6_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "tl6_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "GanttProject 3.3"
+     ]
+    ]
+   },
+   {
+    "name": "tl6_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Planning du stage"
+     ]
+    ]
+   },
+   {
+    "name": "prj",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "prj_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2 projets"
+     ],
+     [
+      "backend : API Laravel"
+     ],
+     [
+      "frontend : application Flutter"
+     ]
+    ]
+   },
+   {
+    "name": "cmd",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "cmd_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "composer create-project laravel/laravel backend   ·   php artisan install:api   ·   flutter create frontend   ·   git push"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 28,
+  "notes": "Le cœur de MarketScope, ce sont les règles qui garantissent la fiabilité des données. Elles sont appliquées par le serveur, donc impossibles à contourner depuis le téléphone.\n(clic) Un seul relevé par jour pour un même contributeur, un même produit et un même marché : vérifié par le contrôleur et par une contrainte d’unicité dans la base.\n(clic) Un relevé ne peut jamais être modifié après l’envoi : on garde la trace de ce qui a été observé.\n(clic) Un prix qui s’écarte de plus de 40 % de la moyenne des 14 derniers jours est automatiquement signalé et exclu de la comparaison.\n(clic) Et un relevé de plus de 14 jours est marqué obsolète, par une tâche planifiée chaque nuit.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Les règles qui rendent les données fiables"
+     ]
+    ]
+   },
+   {
+    "name": "rl0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rl0_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "rl0_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "relevé par jour"
+     ]
+    ]
+   },
+   {
+    "name": "rl0_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "par contributeur, produit et marché"
+     ]
+    ]
+   },
+   {
+    "name": "rl0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Contrôleur + contrainte UNIQUE en base"
+     ]
+    ]
+   },
+   {
+    "name": "rl1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rl1_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "0"
+     ]
+    ]
+   },
+   {
+    "name": "rl1_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "modification"
+     ]
+    ]
+   },
+   {
+    "name": "rl1_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "après l’envoi d’un relevé"
+     ]
+    ]
+   },
+   {
+    "name": "rl1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Traçabilité : une erreur se corrige par un nouveau relevé"
+     ]
+    ]
+   },
+   {
+    "name": "rl2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rl2_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "40 %"
+     ]
+    ]
+   },
+   {
+    "name": "rl2_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "d’écart maximum"
+     ]
+    ]
+   },
+   {
+    "name": "rl2_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "par rapport à la moyenne des 14 derniers jours"
+     ]
+    ]
+   },
+   {
+    "name": "rl2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Au-delà : relevé « signalé » et exclu de la comparaison"
+     ]
+    ]
+   },
+   {
+    "name": "rl3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "rl3_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "14 j"
+     ]
+    ]
+   },
+   {
+    "name": "rl3_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "de validité"
+     ]
+    ]
+   },
+   {
+    "name": "rl3_s",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "au-delà, le prix est obsolète"
+     ]
+    ]
+   },
+   {
+    "name": "rl3_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Tâche planifiée chaque nuit"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 29,
+  "notes": "Voici un extrait de code représentatif : la méthode detecterPrixAnormal du service AnomalieDetectionService.\n(clic) Elle calcule d’abord la moyenne des relevés valides du même produit sur les 14 derniers jours, sans compter le relevé qu’on vient d’enregistrer.\n(clic) Elle calcule ensuite l’écart en pourcentage entre le nouveau prix et cette moyenne.\n(clic) Si l’écart dépasse le seuil de 40 %, le relevé passe au statut « signalé » et un signalement « prix anormal » est créé pour l’administrateur.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Codage : détection d’un prix anormal"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "app/Services/AnomalieDetectionService.php"
+     ]
+    ]
+   },
+   {
+    "name": "Text 3",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "public function ",
+      "detecterPrixAnormal",
+      "(\n        RelevePrix $releve): ?Signalement\n{\n",
+      "    // moyenne des 14 derniers jours (hors relevé courant)\n",
+      "    $moyenne = $this->moyenneRecentPourProduit(\n        $releve->produit_id, $releve->id);\n\n",
+      "    $ecart = abs($releve->valeur - $moyenne) / $moyenne * 100;\n\n",
+      "    if ($ecart > self::SEUIL_ECART) {        ",
+      "// 40 %\n",
+      "        $releve->update(['statut' => 'signale']);"
+     ],
+     [
+      "        return Signalement::create(["
+     ],
+     [
+      "            'releve_id' => $releve->id,"
+     ],
+     [
+      "            'type_anomalie' => 'prix_anormal']);"
+     ],
+     [
+      "    }"
+     ],
+     [
+      "    return null;"
+     ],
+     [
+      "}"
+     ]
+    ]
+   },
+   {
+    "name": "ex0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ex0_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ex0_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "ex0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Moyenne récente"
+     ],
+     [
+      "des relevés valides du même produit sur 14 jours, hors relevé courant"
+     ]
+    ]
+   },
+   {
+    "name": "ex1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ex1_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ex1_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "ex1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Écart en %"
+     ],
+     [
+      "entre le nouveau prix et cette moyenne"
+     ]
+    ]
+   },
+   {
+    "name": "ex2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ex2_c",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ex2_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "ex2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Seuil de 40 %"
+     ],
+     [
+      "dépassé : statut « signalé » + signalement « prix anormal »"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 30,
+  "notes": "Pour garantir la qualité, l’application est couverte par des tests automatisés.\n(clic) 56 tests vérifient l’API : règles métier, sécurité et droits d’accès ; 40 tests vérifient l’application Flutter : widgets, modèles et accessibilité. L’API expose au total 30 routes.\n(clic) Pour la mise en ligne : le code est versionné sur GitHub ; l’API et la base MySQL sont déployées sur Wasmer Edge, en HTTPS ; et l’application est distribuée sous forme d’un APK signé, publié en version 1.0.0.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Tests, sécurité et mise en ligne"
+     ]
+    ]
+   },
+   {
+    "name": "ts0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ts0_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "56"
+     ]
+    ]
+   },
+   {
+    "name": "ts0_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "tests de l’API"
+     ]
+    ]
+   },
+   {
+    "name": "ts0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "règles métier, sécurité, droits d’accès"
+     ]
+    ]
+   },
+   {
+    "name": "ts1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ts1_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "40"
+     ]
+    ]
+   },
+   {
+    "name": "ts1_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "tests Flutter"
+     ]
+    ]
+   },
+   {
+    "name": "ts1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "widgets, modèles, accessibilité"
+     ]
+    ]
+   },
+   {
+    "name": "ts2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "ts2_n",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "30"
+     ]
+    ]
+   },
+   {
+    "name": "ts2_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "routes REST"
+     ]
+    ]
+   },
+   {
+    "name": "ts2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "publiques, connectées, administrateur"
+     ]
+    ]
+   },
+   {
+    "name": "dp0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "dp0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "dp0_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "GitHub"
+     ]
+    ]
+   },
+   {
+    "name": "dp0_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Code versionné"
+     ],
+     [
+      "release v1.0.0"
+     ]
+    ]
+   },
+   {
+    "name": "dpa0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "dp1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "dp1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "dp1_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Wasmer Edge"
+     ]
+    ]
+   },
+   {
+    "name": "dp1_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "API + MySQL"
+     ],
+     [
+      "en HTTPS"
+     ]
+    ]
+   },
+   {
+    "name": "dpa1",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "dp2",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "dp2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "dp2_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "APK signé"
+     ]
+    ]
+   },
+   {
+    "name": "dp2_d",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MarketScope-1.0.0"
+     ],
+     [
+      "Android 6.0 ou plus"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 31,
+  "notes": "Pour mieux comprendre le fonctionnement de MarketScope, je vais maintenant procéder à une démonstration sur mon téléphone, affiché à l’écran grâce à scrcpy.\nScénario : 1) tableau de bord sans compte ; 2) comparaison du riz ; 3) évolution des prix ; 4) carte des marchés ; 5) question à l’assistant ; 6) connexion et saisie d’un relevé valide ; 7) même relevé refusé ; 8) prix anormal signalé ; 9) espace administrateur : signalements, suppression refusée, export CSV.",
+  "shapes": [
+   {
+    "name": "Shape 0",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Text 1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "DÉMONSTRATION"
+     ]
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MarketScope en direct sur smartphone"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 3",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 4",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "1"
+     ]
+    ]
+   },
+   {
+    "name": "Text 5",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Consulter et comparer sans compte"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 6",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 7",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "2"
+     ]
+    ]
+   },
+   {
+    "name": "Text 8",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Suivre l’évolution et localiser les marchés"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 9",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 10",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "3"
+     ]
+    ]
+   },
+   {
+    "name": "Text 11",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Interroger l’assistant IA"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 12",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 13",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "4"
+     ]
+    ]
+   },
+   {
+    "name": "Text 14",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Saisir un relevé : accepté, doublon refusé, prix signalé"
+     ]
+    ]
+   },
+   {
+    "name": "Shape 15",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "Text 16",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "5"
+     ]
+    ]
+   },
+   {
+    "name": "Text 17",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Administrer : signalements, référentiel, export CSV"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 32,
+  "notes": "Pour conclure : ce projet visait à aider les consommateurs de Toliara à identifier le marché le plus avantageux pour un produit essentiel.\n(clic) Grâce à la méthode 2TUP et à UML, puis à Flutter, Laravel et MySQL, j’ai réalisé MarketScope : une application qui permet de consulter, comparer et suivre les prix, alimentée par des contributeurs sur le terrain, avec des règles qui garantissent des données fiables. Elle est en ligne et installable.\n(clic) Plusieurs perspectives s’ouvrent : étendre à d’autres marchés et d’autres villes, permettre la saisie hors connexion, proposer une version en malgache, mettre en place une réputation des contributeurs et des alertes de baisse de prix, et publier une version web.\nCe stage m’a permis de mener un projet complet, de la modélisation jusqu’au déploiement.",
+  "shapes": [
+   {
+    "name": "Text 1",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     [
+      "Conclusion et perspectives"
+     ]
+    ]
+   },
+   {
+    "name": "cc",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "cc_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "CE QUI A ÉTÉ RÉALISÉ"
+     ]
+    ]
+   },
+   {
+    "name": "cc_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Conception avec 2TUP et UML"
+     ],
+     [
+      "Application Flutter + API Laravel + MySQL, en ligne"
+     ],
+     [
+      "Consultation libre, comparaison, évolution, carte, assistant"
+     ],
+     [
+      "Données fiables : anti-doublon, relevés immuables, prix anormaux et obsolètes détectés"
+     ]
+    ]
+   },
+   {
+    "name": "pp",
+    "type": "AUTO_SHAPE (1)",
+    "paras": [
+     []
+    ]
+   },
+   {
+    "name": "pp_h",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "PERSPECTIVES"
+     ]
+    ]
+   },
+   {
+    "name": "pr0_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pr0_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "D’autres marchés et d’autres villes"
+     ]
+    ]
+   },
+   {
+    "name": "pr1_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pr1_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Saisie hors connexion et synchronisation"
+     ]
+    ]
+   },
+   {
+    "name": "pr2_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pr2_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Version en malgache"
+     ]
+    ]
+   },
+   {
+    "name": "pr3_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pr3_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Réputation des contributeurs"
+     ]
+    ]
+   },
+   {
+    "name": "pr4_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pr4_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Alertes de baisse de prix"
+     ]
+    ]
+   },
+   {
+    "name": "pr5_i",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "pr5_t",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Version web avec le même code"
+     ]
+    ]
+   },
+   {
+    "name": "Slide Number Placeholder 0",
+    "type": "PLACEHOLDER (14)",
+    "paras": [
+     []
+    ]
+   }
+  ]
+ },
+ {
+  "slide": 33,
+  "notes": "C’est ici que s’achève ma présentation. Je vous remercie de votre aimable attention et je reste à votre disposition pour répondre à vos questions.",
+  "shapes": [
+   {
+    "name": "Image 0",
+    "type": "PICTURE (13)"
+   },
+   {
+    "name": "Text 0",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Merci de votre aimable attention"
+     ]
+    ]
+   },
+   {
+    "name": "Text 1",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "Je reste à votre disposition pour vos questions"
+     ]
+    ]
+   },
+   {
+    "name": "Text 2",
+    "type": "TEXT_BOX (17)",
+    "paras": [
+     [
+      "MANAHIRA Norlande Hubert · MarketScope · ENI 2025-2026"
+     ]
+    ]
+   }
+  ]
+ }
+]

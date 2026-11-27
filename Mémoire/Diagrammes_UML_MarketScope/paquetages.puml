@@ -1,0 +1,117 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+
+skinparam packageStyle folder
+package "Application mobile (Flutter) - lib" {
+  package "screens" as FS {
+  }
+  package "widgets" as FW {
+  }
+  package "services" as FSV {
+  }
+  package "models" as FM {
+  }
+  package "theme" as FT {
+  }
+  package "config" as FC {
+  }
+  package "utils" as FU {
+  }
+}
+package "API REST (Laravel) - app" {
+  package "routes" as LR {
+  }
+  package "Http" {
+    package "Controllers" as LC {
+    }
+    package "Middleware" as LMW {
+    }
+    package "Requests" as LRQ {
+    }
+    package "Resources" as LRS {
+    }
+  }
+  package "Services" as LS {
+  }
+  package "Models" as LM {
+  }
+  package "Console" as LCO {
+  }
+  package "database" as LDB {
+  }
+}
+FS ..> FW : <<import>>
+FS ..> FSV : <<import>>
+FS ..> FT : <<import>>
+FS ..> FU : <<import>>
+FSV ..> FM : <<import>>
+FSV ..> FC : <<import>>
+FSV ..> LR : <<use>> HTTPS / JSON
+LR ..> LMW : <<use>>
+LR ..> LC : <<use>>
+LC ..> LRQ : <<import>>
+LC ..> LRS : <<import>>
+LC ..> LS : <<import>>
+LC ..> LM : <<import>>
+LS ..> LM : <<import>>
+LCO ..> LS : <<import>>
+LM ..> LDB : <<access>>
+
+@enduml

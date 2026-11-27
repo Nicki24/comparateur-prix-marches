@@ -1,0 +1,124 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide circle
+skinparam linetype ortho
+class AdminGestionScreen <<dialogue>> {
+  -elements : Marche[*]
+  +ajouter() : void
+  +modifier() : void
+  +desactiver() : void
+  +supprimer() : void
+  +fusionner() : void
+}
+class MarcheService <<contrôle>> {
+  +lister(tout : bool) : Marche[*]
+  +creer(m : Marche) : Marche
+  +modifier(m : Marche) : Marche
+  +desactiver(id : int) : void
+  +reactiver(id : int) : void
+  +supprimerDefinitivement(id : int) : String
+  +fusionner(doublon : int, cible : int) : String
+}
+class MarcheController <<contrôle>> {
+  +store(requete) : JsonResponse
+  +update(requete, marche) : JsonResponse
+  +destroy(marche) : JsonResponse
+  +supprimerDefinitivement(requete, marche) : JsonResponse
+  +fusionner(requete, marche) : JsonResponse
+}
+class GestionReferentielService <<contrôle>> {
+  +supprimer(element, admin) : void
+  +fusionner(doublon, cible, admin) : void
+  +liens(element) : array
+}
+class Marche <<entité>> {
+  -id : int
+  -nom : string
+  -localisation : string
+  -quartier : string
+  -latitude : decimal
+  -longitude : decimal
+  -description : string
+  -actif : bool
+  +aUnePosition() : bool
+  +relevesPrix() : RelevePrix[*]
+}
+class RelevePrix <<entité>> {
+  -id : int
+  -valeur : decimal
+  -date_releve : date
+  -commentaire : string
+  -statut : string
+  -created_at : datetime
+  +produit() : Produit
+  +marche() : Marche
+  +utilisateur() : User
+  +signalements() : Signalement[*]
+}
+
+
+AdminGestionScreen "1" --> "1" MarcheService : gère via
+MarcheService "1" --> "1" MarcheController : HTTPS
+MarcheController "1" --> "0..*" Marche : administre
+MarcheController "1" --> "1" GestionReferentielService : délègue à
+GestionReferentielService "1" --> "0..*" RelevePrix : vérifie les liens avec
+Marche "1" -- "0..*" RelevePrix : concerne
+
+@enduml

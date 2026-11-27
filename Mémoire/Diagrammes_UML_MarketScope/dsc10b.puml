@@ -1,0 +1,96 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide footbox
+skinparam maxMessageSize 150
+skinparam ParticipantPadding 4
+actor "Administrateur" as A
+boundary ":AdminGestionScreen" as V
+control ":MarcheService" as SV
+control ":MarcheController" as C
+control ":GestionReferentielService" as GR
+entity ":Marche" as M
+entity ":RelevePrix" as R
+alt supprimer définitivement
+  A -> V : 1- supprimer définitivement
+  V -> SV : 1.1- supprimerDefinitivement(id)
+  SV -> C : 1.2- DELETE /api/marches/{id}/definitif
+  C -> GR : 1.3- supprimer(marche)
+  GR -> R : 1.4- relevés liés ?
+  alt relevés liés
+    GR --> C : 1.5- refus
+    C --> SV : 1.6- 409 « suppression impossible »
+    V --> A : 2- proposer la désactivation
+  else aucun relevé
+    GR -> M : 2.1- delete()
+    C --> SV : 2.2- 200
+    V --> A : 3- marché supprimé
+  end
+else fusionner
+  A -> V : 4- choisir doublon et cible
+  V -> SV : 4.1- fusionner(doublonId, cibleId)
+  SV -> C : 4.2- POST /api/marches/{id}/fusionner
+  C -> GR : 4.3- fusionner(doublon, cible)
+  GR -> R : 4.4- update(marche_id = cible)
+  GR -> M : 4.5- delete(doublon)
+  C --> SV : 4.6- 200
+  V --> A : 5- fusion effectuée
+end
+
+@enduml

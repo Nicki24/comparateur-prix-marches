@@ -1,0 +1,87 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+hide footbox
+skinparam maxMessageSize 150
+skinparam ParticipantPadding 4
+actor "Administrateur" as A
+boundary ":AdminGestionScreen" as V
+control ":MarcheService" as SV
+control ":MarcheController" as C
+control ":GestionReferentielService" as GR
+entity ":Marche" as M
+entity ":RelevePrix" as R
+alt ajouter / modifier
+  A -> V : 1- saisir les informations du marché
+  V -> SV : 1.1- creer(marche) / modifier(marche)
+  SV -> C : 1.2- POST /api/marches | PUT /api/marches/{id}
+  C -> M : 1.3- create() / update()
+  C --> SV : 1.4- 201 / 200 {marche}
+  SV --> V : 1.5- Marche
+  V --> A : 2- afficher le marché
+else désactiver
+  A -> V : 3- désactiver le marché
+  V -> SV : 3.1- desactiver(id)
+  SV -> C : 3.2- DELETE /api/marches/{id}
+  C -> M : 3.3- update(actif = false)
+  C --> SV : 3.4- 200
+  V --> A : 4- marché désactivé
+end
+
+@enduml

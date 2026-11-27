@@ -1,0 +1,113 @@
+@startuml
+
+skinparam dpi 170
+skinparam shadowing false
+skinparam defaultFontName "DejaVu Sans"
+skinparam defaultFontSize 12
+skinparam ArrowColor #1F3A5F
+skinparam ActorBorderColor #1F3A5F
+skinparam ActorBackgroundColor #FFFFFF
+skinparam usecase {
+  BackgroundColor #E8F0FA
+  BorderColor #1F4E79
+}
+skinparam rectangle {
+  BorderColor #1F4E79
+  BackgroundColor #FFFFFF
+}
+skinparam package {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam note {
+  BackgroundColor #FFF8DC
+  BorderColor #A08000
+}
+skinparam sequence {
+  ParticipantBorderColor #1F4E79
+  ParticipantBackgroundColor #E8F0FA
+  LifeLineBorderColor #7F7F7F
+  LifeLineBackgroundColor #D9E2F3
+  ActorBorderColor #1F3A5F
+  BoxBorderColor #1F4E79
+  GroupBorderColor #1F4E79
+  GroupBackgroundColor #F2F2F2
+}
+skinparam class {
+  BackgroundColor #F7FAFD
+  BorderColor #1F4E79
+  HeaderBackgroundColor #D9E2F3
+  StereotypeFontColor #1F3A5F
+}
+skinparam node {
+  BorderColor #1F4E79
+  BackgroundColor #F7FAFD
+}
+skinparam component {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam database {
+  BorderColor #1F4E79
+  BackgroundColor #E8F0FA
+}
+skinparam boundaryBorderColor #1F4E79
+skinparam boundaryBackgroundColor #E8F0FA
+skinparam controlBorderColor #1F4E79
+skinparam controlBackgroundColor #E8F0FA
+skinparam entityBorderColor #1F4E79
+skinparam entityBackgroundColor #E8F0FA
+
+left to right direction
+actor "Consommateur" as C
+actor "Contributeur" as K
+actor "Administrateur" as A
+actor "Service d'IA" as IA <<système>>
+actor "Service\ncartographique" as OSM <<système>>
+actor "Planificateur" as P <<système>>
+K -up-|> C
+A -up-|> K
+rectangle "MarketScope" {
+  package "Consultation" {
+    usecase "Créer un compte" as UC02
+    usecase "Consulter le\ntableau de bord" as UC03
+    usecase "Comparer les prix\nd'un produit" as UC04
+    usecase "Consulter l'évolution\ndes prix" as UC05
+    usecase "Localiser les marchés\nsur la carte" as UC06
+    usecase "Interroger\nl'assistant IA" as UC07
+  }
+  package "Contribution" {
+    usecase "S'authentifier" as UC01
+    usecase "Saisir un relevé\nde prix" as UC08
+    usecase "Consulter l'historique\nde ses relevés" as UC09
+  }
+  package "Administration" {
+    usecase "Gérer les marchés" as UC10
+    usecase "Gérer les produits" as UC11
+    usecase "Traiter les\nsignalements" as UC12
+    usecase "Exporter les relevés\n(CSV)" as UC13
+  }
+}
+C -- UC02
+C -- UC03
+C -- UC04
+C -- UC05
+C -- UC06
+C -- UC07
+K -- UC08
+K -- UC09
+A -- UC10
+A -- UC11
+A -- UC12
+A -- UC13
+UC08 ..> UC01 : <<include>>
+UC09 ..> UC01 : <<include>>
+UC10 ..> UC01 : <<include>>
+UC11 ..> UC01 : <<include>>
+UC12 ..> UC01 : <<include>>
+UC13 ..> UC01 : <<include>>
+UC06 -- OSM
+UC07 -- IA
+UC12 -- P
+
+@enduml
