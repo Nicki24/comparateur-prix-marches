@@ -34,6 +34,15 @@ class AdminGestionScreen extends StatefulWidget {
 
 class _AdminGestionScreenState extends State<AdminGestionScreen> {
   late Future<dynamic> _futur;
+  List<String> _categoriesProduits = const [];
+
+  static const _categoriesParDefaut = <String>[
+    'Céréales',
+    'Fruits & légumes',
+    'Légumineuses',
+    'Produits de base',
+    'Produits laitiers',
+  ];
 
   bool get _estMarches => widget.type == AdminGestionType.marches;
 
@@ -47,7 +56,34 @@ class _AdminGestionScreenState extends State<AdminGestionScreen> {
     if (_estMarches) {
       return MarcheService.lister(tout: true);
     }
-    return ProduitService.lister(tout: true);
+    final produits = await ProduitService.lister(tout: true);
+    _categoriesProduits = _fusionnerCategories(produits);
+    return produits;
+  }
+
+  List<String> _fusionnerCategories(Iterable<Produit> produits) {
+    final categories = <String>{..._categoriesParDefaut};
+    for (final produit in produits) {
+      final categorie = produit.categorie?.trim();
+      if (categorie != null && categorie.isNotEmpty) {
+        categories.add(categorie);
+      }
+    }
+    return categories.toList()
+      ..sort((a, b) => a.toLowerCase().compareTo(b.toLowerCase()));
+  }
+
+  List<String> _categoriesPour(Produit? existant) {
+    final categories = <String>{
+      ..._categoriesParDefaut,
+      ..._categoriesProduits,
+    };
+    final actuelle = existant?.categorie?.trim();
+    if (actuelle != null && actuelle.isNotEmpty) {
+      categories.add(actuelle);
+    }
+    return categories.toList()
+      ..sort((a, b) => a.toLowerCase().compareTo(b.toLowerCase()));
   }
 
   Future<void> _recharger() async {
@@ -514,9 +550,8 @@ class _AdminGestionScreenState extends State<AdminGestionScreen> {
     final estModification = existant != null;
     final nomController = TextEditingController(text: existant?.nom);
     final uniteController = TextEditingController(text: existant?.uniteMesure);
-    final categorieController = TextEditingController(
-      text: existant?.categorie,
-    );
+    var categorieChoisie = existant?.categorie?.trim() ?? '';
+    final categories = _categoriesPour(existant);
     final formulaire = GlobalKey<FormState>();
     var modifie = false;
     var autoriserFermeture = false;
@@ -579,9 +614,8 @@ class _AdminGestionScreenState extends State<AdminGestionScreen> {
                       labelText: 'Nom du produit',
                     ),
                     onChanged: (_) => marquerModifie(setDialogState),
-                    validator: (v) => (v == null || v.trim().isEmpty)
-                        ? 'Nom requis.'
-                        : null,
+                    validator: (v) =>
+                        (v == null || v.trim().isEmpty) ? 'Nom requis.' : null,
                   ),
                   const SizedBox(height: 12),
                   TextFormField(
@@ -596,12 +630,26 @@ class _AdminGestionScreenState extends State<AdminGestionScreen> {
                         : null,
                   ),
                   const SizedBox(height: 12),
-                  TextFormField(
-                    controller: categorieController,
+                  DropdownButtonFormField<String>(
+                    value: categorieChoisie,
+                    isExpanded: true,
                     decoration: const InputDecoration(
                       labelText: 'Catégorie (facultatif)',
                     ),
-                    onChanged: (_) => marquerModifie(setDialogState),
+                    items: [
+                      const DropdownMenuItem(value: '', child: Text('Aucune')),
+                      for (final categorie in categories)
+                        DropdownMenuItem(
+                          value: categorie,
+                          child: Text(categorie),
+                        ),
+                    ],
+                    onChanged: (valeur) {
+                      setDialogState(() {
+                        categorieChoisie = valeur ?? '';
+                        modifie = true;
+                      });
+                    },
                   ),
                 ],
               ),
@@ -631,9 +679,9 @@ class _AdminGestionScreenState extends State<AdminGestionScreen> {
 
     final nom = nomController.text.trim();
     final uniteMesure = uniteController.text.trim();
-    final categorie = categorieController.text.trim().isEmpty
+    final categorie = categorieChoisie.trim().isEmpty
         ? null
-        : categorieController.text.trim();
+        : categorieChoisie.trim();
 
     try {
       if (estModification) {
