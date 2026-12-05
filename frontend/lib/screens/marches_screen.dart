@@ -737,6 +737,10 @@ class _LignePrixMarche extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final produit = releve.produit!;
+    final dateHeure = releve.createdAt == null
+        ? formaterDateLisible(releve.dateReleve)
+        : '${formaterDateLisible(releve.dateReleve)} à '
+            '${formaterHeure(releve.dateHeureReleve)}';
     return InkWell(
       onTap: () => Navigator.of(context).push(
         MaterialPageRoute<void>(
@@ -768,7 +772,7 @@ class _LignePrixMarche extends StatelessWidget {
                     style: theme.textTheme.titleSmall,
                   ),
                   Text(
-                    'Relevé le ${formaterDateLisible(releve.dateReleve)}',
+                    'Relevé le $dateHeure',
                     style: theme.textTheme.bodySmall,
                   ),
                 ],

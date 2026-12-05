@@ -893,6 +893,10 @@ class _LigneReleve extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final dateHeure = releve.createdAt == null
+        ? formaterDateLisible(releve.dateReleve)
+        : '${formaterDateLisible(releve.dateReleve)} à '
+            '${formaterHeure(releve.dateHeureReleve)}';
     return Padding(
       padding:
           const EdgeInsets.symmetric(horizontal: AppSpacing.md, vertical: 12),
@@ -916,7 +920,7 @@ class _LigneReleve extends StatelessWidget {
                   style: theme.textTheme.titleSmall,
                 ),
                 Text(
-                  '${nomCourtMarche(releve.marche?.nom ?? '')} · ${formaterDateLisible(releve.dateReleve)}',
+                  '${nomCourtMarche(releve.marche?.nom ?? '')} · $dateHeure',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: theme.textTheme.bodySmall,

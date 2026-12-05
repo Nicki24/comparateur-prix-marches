@@ -53,6 +53,7 @@ void main() {
       'id': 1,
       'valeur': 3200,
       'date_releve': '2026-09-08',
+      'created_at': '2026-09-08T14:32:00',
       'commentaire': null,
       'statut': 'valide',
       'produit': {'id': 1, 'nom': 'Riz local', 'unite_mesure': 'kilo'},
@@ -60,6 +61,8 @@ void main() {
     });
     expect(releve.valeur, 3200);
     expect(releve.dateReleve, DateTime(2026, 9, 8));
+    expect(releve.createdAt, DateTime(2026, 9, 8, 14, 32));
+    expect(releve.dateHeureReleve, DateTime(2026, 9, 8, 14, 32));
     expect(releve.produit?.nom, 'Riz local');
     expect(releve.marche?.nom, 'Marché');
     expect(releve.estSignale, isFalse);

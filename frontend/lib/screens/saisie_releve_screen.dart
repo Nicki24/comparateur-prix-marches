@@ -170,10 +170,14 @@ class _SaisieReleveScreenState extends State<SaisieReleveScreen> {
   }
 
   Future<void> _confirmerEnvoi(RelevePrix releve) async {
+    final quand = formaterDateHeure(
+      releve.dateReleve,
+      heure: releve.createdAt,
+    );
     final message = releve.estSignale
-        ? 'Relevé enregistré, mais un prix anormal a été détecté. '
+        ? 'Relevé enregistré le $quand, mais un prix anormal a été détecté. '
             'Il sera vérifié par un administrateur.'
-        : 'Relevé de ${formaterPrix(releve.valeur)} enregistré. '
+        : 'Relevé de ${formaterPrix(releve.valeur)} enregistré le $quand. '
             'Merci pour votre contribution !';
 
     await showDialog<void>(
@@ -361,7 +365,7 @@ class _SaisieReleveScreenState extends State<SaisieReleveScreen> {
                                   CrossAxisAlignment.start,
                               children: [
                                 const Text(
-                                  'Date du relevé',
+                                  'Date et heure du relevé',
                                   style: TextStyle(
                                       fontWeight:
                                           FontWeight.w600,
@@ -375,6 +379,13 @@ class _SaisieReleveScreenState extends State<SaisieReleveScreen> {
                                     color: Theme.of(context)
                                         .colorScheme
                                         .onSurfaceVariant,
+                                  ),
+                                ),
+                                const Text(
+                                  'Heure automatique à l’envoi',
+                                  style: TextStyle(
+                                    fontSize: 11.5,
+                                    fontStyle: FontStyle.italic,
                                   ),
                                 ),
                               ],

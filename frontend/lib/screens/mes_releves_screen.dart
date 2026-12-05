@@ -186,7 +186,7 @@ class _MesRelevesScreenState extends State<MesRelevesScreen> {
                                 ),
                                 const SizedBox(height: 3),
                                 Text(
-                                  '${r.marche?.nom ?? 'Marché'} · Relevé le ${formaterDate(r.dateReleve)}',
+                                  '${r.marche?.nom ?? 'Marché'} · Relevé le ${formaterDateHeure(r.dateReleve, heure: r.createdAt)}',
                                   maxLines: 1,
                                   overflow:
                                       TextOverflow.ellipsis,

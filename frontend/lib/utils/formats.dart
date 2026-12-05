@@ -26,6 +26,15 @@ String formaterDate(DateTime date) {
   return DateFormat('dd/MM/yyyy', 'fr').format(date);
 }
 
+/// Formatage d'une date avec l'heure d'enregistrement (ex. « 08/09/2026 à 14:32 »).
+String formaterDateHeure(DateTime date, {DateTime? heure}) {
+  final jour = formaterDate(date);
+  if (heure == null) {
+    return jour;
+  }
+  return '$jour à ${formaterHeure(heure)}';
+}
+
 /// Formatage d'une date courte (ex. « 08/09 »).
 String formaterDateCourte(DateTime date) {
   return DateFormat('dd/MM', 'fr').format(date);

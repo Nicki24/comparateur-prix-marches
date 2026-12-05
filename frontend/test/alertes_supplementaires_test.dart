@@ -66,6 +66,8 @@ void main() async {
 
         await tester.tap(find.text('Ouvrir le formulaire'));
         await tester.pumpAndSettle();
+        expect(find.text('Date et heure du relevé'), findsOneWidget);
+        expect(find.text('Heure automatique à l’envoi'), findsOneWidget);
         await tester.enterText(find.byType(TextFormField), '3200');
         await tester.pumpAndSettle();
 

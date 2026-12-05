@@ -10,6 +10,7 @@ class RelevePrix {
     this.commentaire,
     this.produit,
     this.marche,
+    this.createdAt,
   });
 
   final int id;
@@ -20,7 +21,26 @@ class RelevePrix {
   final Produit? produit;
   final Marche? marche;
 
+  /// Heure d'enregistrement du relevé, automatiquement fournie par l'API.
+  final DateTime? createdAt;
+
   bool get estSignale => statut == 'signale';
+
+  /// Date choisie par le contributeur, associée à l'heure d'enregistrement.
+  DateTime get dateHeureReleve {
+    final heure = createdAt;
+    if (heure == null) {
+      return dateReleve;
+    }
+    return DateTime(
+      dateReleve.year,
+      dateReleve.month,
+      dateReleve.day,
+      heure.hour,
+      heure.minute,
+      heure.second,
+    );
+  }
 
   factory RelevePrix.fromJson(Map<String, dynamic> json) {
     return RelevePrix(
@@ -36,6 +56,9 @@ class RelevePrix {
           : null,
       marche: json['marche'] is Map<String, dynamic>
           ? Marche.fromJson(json['marche'] as Map<String, dynamic>)
+          : null,
+      createdAt: json['created_at'] is String
+          ? DateTime.tryParse(json['created_at'] as String)?.toLocal()
           : null,
     );
   }
