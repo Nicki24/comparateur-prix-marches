@@ -20,7 +20,18 @@ import '../utils/mise_en_page.dart';
 
 /// Formulaire de saisie d'un relevé de prix (contributeur).
 class SaisieReleveScreen extends StatefulWidget {
-  const SaisieReleveScreen({super.key});
+  const SaisieReleveScreen({
+    super.key,
+    this.produitInitial,
+    this.marcheInitial,
+    this.valeurInitiale,
+  });
+
+  /// Valeurs proposées quand le formulaire part d'un relevé existant
+  /// (« Saisir un autre prix »). Elles restent entièrement modifiables.
+  final Produit? produitInitial;
+  final Marche? marcheInitial;
+  final double? valeurInitiale;
 
   @override
   State<SaisieReleveScreen> createState() => _SaisieReleveScreenState();
@@ -51,10 +62,68 @@ class _SaisieReleveScreenState extends State<SaisieReleveScreen> {
   @override
   void initState() {
     super.initState();
+    // Rempli avant l'écouteur : préremplir n'est pas une modification.
+    final valeurInitiale = widget.valeurInitiale;
+    if (valeurInitiale != null) {
+      _prixController.text = _formaterValeurSaisie(valeurInitiale);
+    }
     _prixController.addListener(_marquerModifie);
     _commentaireController.addListener(_marquerModifie);
-    _futurProduits = ProduitService.lister();
-    _futurMarches = MarcheService.lister();
+    _produitChoisi = widget.produitInitial;
+    _marcheChoisi = widget.marcheInitial;
+    _futurProduits = ProduitService.lister().then(_resoudreProduit);
+    _futurMarches = MarcheService.lister().then(_resoudreMarche);
+  }
+
+  String _formaterValeurSaisie(double valeur) {
+    if (valeur == valeur.roundToDouble()) {
+      return valeur.toStringAsFixed(0);
+    }
+    return valeur
+        .toStringAsFixed(2)
+        .replaceFirst(RegExp(r'0+$'), '')
+        .replaceFirst(RegExp(r'\.$'), '');
+  }
+
+  /// Remplace le produit prérempli par l'instance de la liste chargée :
+  /// les menus déroulants comparent les valeurs par identité.
+  List<Produit> _resoudreProduit(List<Produit> liste) {
+    final initial = widget.produitInitial;
+    if (initial == null) {
+      return liste;
+    }
+    for (final produit in liste) {
+      if (produit.id == initial.id) {
+        if (mounted) {
+          setState(() => _produitChoisi = produit);
+        }
+        return liste;
+      }
+    }
+    // Produit désactivé depuis : on le conserve pour ne pas perdre la saisie.
+    if (mounted) {
+      setState(() => _produitChoisi = initial);
+    }
+    return [...liste, initial];
+  }
+
+  List<Marche> _resoudreMarche(List<Marche> liste) {
+    final initial = widget.marcheInitial;
+    if (initial == null) {
+      return liste;
+    }
+    for (final marche in liste) {
+      if (marche.id == initial.id) {
+        if (mounted) {
+          setState(() => _marcheChoisi = marche);
+        }
+        return liste;
+      }
+    }
+    if (mounted) {
+      setState(() => _marcheChoisi = initial);
+    }
+    return [...liste, initial];
   }
 
   @override

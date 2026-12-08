@@ -27,4 +27,16 @@ void main() {
     expect(nomCourtProduit('Riz local (kilo)'), 'Riz local');
     expect(nomCourtProduit('Savon'), 'Savon');
   });
+
+  test('formaterAnciennete', () {
+    expect(formaterAnciennete(0), "aujourd'hui");
+    expect(formaterAnciennete(1), 'hier');
+    expect(formaterAnciennete(4), 'il y a 4 jours');
+  });
+
+  test('formaterEcheance', () {
+    expect(formaterEcheance(0), 'expiré');
+    expect(formaterEcheance(1), 'expire dans 1 jour');
+    expect(formaterEcheance(5), 'expire dans 5 jours');
+  });
 }

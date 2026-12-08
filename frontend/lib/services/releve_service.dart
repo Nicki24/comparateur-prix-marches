@@ -30,6 +30,23 @@ class ReleveService {
     return releve;
   }
 
+  /// Confirme qu'un prix n'a pas changé : enregistre un nouveau relevé
+  /// daté d'aujourd'hui, avec le même produit, le même marché et la même
+  /// valeur. Le relevé d'origine reste intact dans l'historique.
+  static Future<RelevePrix> confirmerMemePrix(RelevePrix source) {
+    final produit = source.produit;
+    final marche = source.marche;
+    if (produit == null || marche == null) {
+      throw StateError('Relevé incomplet : produit ou marché manquant.');
+    }
+    return creer(
+      produitId: produit.id,
+      marcheId: marche.id,
+      valeur: source.valeur,
+      dateReleve: DateTime.now(),
+    );
+  }
+
   /// Historique personnel : les relevés de l'utilisateur connecté.
   static Future<List<RelevePrix>> mesReleves() async =>
       (await mesRelevesAvecTotal()).releves;

@@ -6,6 +6,7 @@ import '../services/releve_service.dart';
 import '../services/rafraichissement.dart';
 import '../theme/app_theme.dart';
 import '../utils/formats.dart';
+import '../widgets/detail_releve.dart';
 import '../widgets/etats.dart';
 import '../widgets/marketscope_header.dart';
 import '../widgets/ms_anim.dart';
@@ -85,8 +86,20 @@ class _MesRelevesScreenState extends State<MesRelevesScreen> {
               );
             }
 
-            final nbSignales =
-                releves.where((r) => r.estSignale).length;
+            final nbAnomalies = releves.where((r) => r.aPrixAnormal).length;
+            final nbObsoletes = releves
+                .where((r) => r.estObsolete && !r.aPrixAnormal)
+                .length;
+            final nbValides = releves.length - nbAnomalies - nbObsoletes;
+            final morceaux = <String>[
+              '${formaterNombre(total)} relevé${total > 1 ? 's' : ''}',
+              '$nbValides valide${nbValides > 1 ? 's' : ''}',
+              if (nbAnomalies > 0) '$nbAnomalies à vérifier',
+              if (nbObsoletes > 0)
+                '$nbObsoletes obsolète${nbObsoletes > 1 ? 's' : ''}',
+              if (total > releves.length)
+                '${releves.length} plus récents affichés',
+            ];
 
             return RefreshIndicator(
               color: theme.marque,
@@ -118,9 +131,7 @@ class _MesRelevesScreenState extends State<MesRelevesScreen> {
                           padding:
                               const EdgeInsets.only(bottom: 4),
                           child: Text(
-                            '${formaterNombre(total)} relevé${total > 1 ? 's' : ''}'
-                            '${total > releves.length ? ' · ${releves.length} plus récents affichés' : ''}'
-                            '${nbSignales > 0 ? ' · $nbSignales signalé${nbSignales > 1 ? 's' : ''}' : ''}',
+                            morceaux.join(' · '),
                             style: theme.textTheme.bodySmall
                                 ?.copyWith(
                               color: theme.colorScheme
@@ -135,6 +146,11 @@ class _MesRelevesScreenState extends State<MesRelevesScreen> {
                   return MsCascade(
                     index: (index - 1) % 7,
                     child: MarketScopeCard(
+                      onTap: () => ouvrirDetailReleve(
+                        context,
+                        releve: r,
+                        serie: releves,
+                      ),
                       padding: const EdgeInsets.symmetric(
                           horizontal: AppSpacing.md,
                           vertical: AppSpacing.sm),
@@ -215,13 +231,26 @@ class _MesRelevesScreenState extends State<MesRelevesScreen> {
                                     ),
                                   ),
                                 const SizedBox(height: 6),
-                                r.estSignale
-                                    ? const StatutBadge.alerte(
-                                        'Signalé — en vérification')
-                                    : const StatutBadge.ok(
-                                        'Validé'),
+                                if (r.aPrixAnormal)
+                                  const StatutBadge.alerte(
+                                      'Signalé — à vérifier')
+                                else if (r.estObsolete)
+                                  const StatutBadge.obsolete(
+                                      'Obsolète — à rafraîchir')
+                                else if (r.estSignale)
+                                  const StatutBadge.alerte(
+                                      'Signalé — en vérification')
+                                else
+                                  const StatutBadge.ok('Validé'),
                               ],
                             ),
+                          ),
+                          const SizedBox(width: 6),
+                          Icon(
+                            PhosphorIconsRegular.caretRight,
+                            size: 16,
+                            color: theme.colorScheme.onSurfaceVariant
+                                .withValues(alpha: 0.6),
                           ),
                         ],
                       ),

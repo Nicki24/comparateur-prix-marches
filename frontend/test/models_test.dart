@@ -68,6 +68,58 @@ void main() {
     expect(releve.estSignale, isFalse);
   });
 
+  test('RelevePrix : signalements, obsolescence et échéance', () {
+    final releve = RelevePrix.fromJson(const {
+      'id': 12,
+      'valeur': 3200,
+      'date_releve': '2026-11-20',
+      'created_at': '2026-11-20T09:15:00',
+      'commentaire': 'Prix stable',
+      'statut': 'signale',
+      'produit': {'id': 1, 'nom': 'Riz local', 'unite_mesure': 'kilo'},
+      'marche': {'id': 1, 'nom': 'Marché', 'localisation': 'Toliara'},
+      'signalements': [
+        {
+          'id': 5,
+          'releve_id': 12,
+          'type_anomalie': 'prix_obsolete',
+          'date_detection': '2026-12-05T03:00:00',
+        },
+      ],
+    });
+
+    expect(releve.signalements, hasLength(1));
+    expect(releve.estObsoleteSignale, isTrue);
+    expect(releve.aPrixAnormal, isFalse);
+    expect(releve.dateSignalementObsolete, DateTime(2026, 12, 5, 3));
+    expect(releve.ageJoursLe(DateTime(2026, 12, 1)), 11);
+    expect(releve.joursAvantExpirationLe(DateTime(2026, 12, 1)), 4);
+    expect(releve.estExpireLe(DateTime(2026, 12, 4)), isFalse);
+    expect(releve.estExpireLe(DateTime(2026, 12, 5)), isTrue);
+    expect(releve.estObsolete, isTrue);
+  });
+
+  test('RelevePrix : un prix anormal reste distinct de l’obsolescence', () {
+    final releve = RelevePrix.fromJson(const {
+      'id': 13,
+      'valeur': 9000,
+      'date_releve': '2026-12-01',
+      'statut': 'signale',
+      'signalements': [
+        {
+          'id': 6,
+          'releve_id': 13,
+          'type_anomalie': 'prix_anormal',
+          'date_detection': '2026-12-01T10:00:00',
+        },
+      ],
+    });
+
+    expect(releve.aPrixAnormal, isTrue);
+    expect(releve.estObsoleteSignale, isFalse);
+    expect(releve.estExpireLe(DateTime(2026, 12, 2)), isFalse);
+  });
+
   test('Signalement.fromJson', () {
     final signalement = Signalement.fromJson(const {
       'id': 1,

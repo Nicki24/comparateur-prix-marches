@@ -14,6 +14,7 @@ import '../services/releve_service.dart';
 import '../services/session.dart';
 import '../theme/app_theme.dart';
 import '../utils/formats.dart';
+import '../widgets/detail_releve.dart';
 import '../widgets/etats.dart';
 import '../widgets/marketscope_header.dart';
 import '../widgets/ms_anim.dart';
@@ -856,7 +857,8 @@ class _DerniersRelevesState extends State<_DerniersReleves> {
               if (snap.connectionState != ConnectionState.done) {
                 return const LinearProgressIndicator(minHeight: 2);
               }
-              final releves = (snap.data ?? const []).take(3).toList();
+              final tous = snap.data ?? const <RelevePrix>[];
+              final releves = tous.take(3).toList();
               if (releves.isEmpty) {
                 return Text(
                   snap.hasError
@@ -872,7 +874,7 @@ class _DerniersRelevesState extends State<_DerniersReleves> {
                     for (var i = 0; i < releves.length; i++) ...[
                       if (i > 0)
                         Divider(height: 1, indent: 64, color: theme.ligne),
-                      _LigneReleve(releve: releves[i]),
+                      _LigneReleve(releve: releves[i], serie: tous),
                     ],
                   ],
                 ),
@@ -886,9 +888,10 @@ class _DerniersRelevesState extends State<_DerniersReleves> {
 }
 
 class _LigneReleve extends StatelessWidget {
-  const _LigneReleve({required this.releve});
+  const _LigneReleve({required this.releve, required this.serie});
 
   final RelevePrix releve;
+  final List<RelevePrix> serie;
 
   @override
   Widget build(BuildContext context) {
@@ -897,7 +900,13 @@ class _LigneReleve extends StatelessWidget {
         ? formaterDateLisible(releve.dateReleve)
         : '${formaterDateLisible(releve.dateReleve)} à '
             '${formaterHeure(releve.dateHeureReleve)}';
-    return Padding(
+    return InkWell(
+      onTap: () => ouvrirDetailReleve(
+        context,
+        releve: releve,
+        serie: serie,
+      ),
+      child: Padding(
       padding:
           const EdgeInsets.symmetric(horizontal: AppSpacing.md, vertical: 12),
       child: Row(
@@ -938,12 +947,18 @@ class _LigneReleve extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 3),
-              releve.estSignale
-                  ? const StatutBadge.alerte('Signalé')
-                  : const StatutBadge.ok('Validé'),
+              if (releve.aPrixAnormal)
+                const StatutBadge.alerte('Signalé')
+              else if (releve.estObsolete)
+                const StatutBadge.obsolete('Obsolète')
+              else if (releve.estSignale)
+                const StatutBadge.alerte('Signalé')
+              else
+                const StatutBadge.ok('Validé'),
             ],
           ),
         ],
+      ),
       ),
     );
   }

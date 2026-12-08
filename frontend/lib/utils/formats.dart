@@ -50,6 +50,29 @@ String formaterHeure(DateTime date) {
   return DateFormat('HH:mm', 'fr').format(date);
 }
 
+/// Ancienneté lisible d'un relevé (ex. « aujourd'hui », « hier »,
+/// « il y a 3 jours »).
+String formaterAnciennete(int jours) {
+  if (jours <= 0) {
+    return "aujourd'hui";
+  }
+  if (jours == 1) {
+    return 'hier';
+  }
+  return 'il y a $jours jours';
+}
+
+/// Échéance d'un relevé avant obsolescence (ex. « expire dans 3 jours »).
+String formaterEcheance(int joursRestants) {
+  if (joursRestants <= 0) {
+    return 'expiré';
+  }
+  if (joursRestants == 1) {
+    return 'expire dans 1 jour';
+  }
+  return 'expire dans $joursRestants jours';
+}
+
 /// Nom de marché sans le préfixe « Marché » (ex. « Andranomena »), pour
 /// les espaces étroits : axes de graphiques, bandeau, puces.
 String nomCourtMarche(String nom) {
