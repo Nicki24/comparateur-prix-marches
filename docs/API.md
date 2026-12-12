@@ -64,7 +64,7 @@ distances et n'est jamais enregistrée.
 | `POST` | `/produits/{id}/fusionner` | 🛡️ | Fusionne un produit doublon dans un autre. |
 | `GET` | `/signalements` | 🛡️ | Relevés signalés (prix anormaux, obsolètes). |
 | `POST` | `/signalements/detecter-obsoletes` | 🛡️ | Marque les relevés de plus de 14 jours comme obsolètes. |
-| `GET` | `/releves/export` | 🛡️ | Export CSV de tous les relevés (cellules protégées contre l'injection de formules). |
+| `GET` | `/releves/export` | 🛡️ | Export CSV de tous les relevés (cellules protégées contre l’injection de formules). Dans l’application : *Profil → Administration → Exporter les relevés (CSV)*. |
 
 ## Maintenance (tâches Wasmer)
 

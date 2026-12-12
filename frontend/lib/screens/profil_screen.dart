@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:phosphor_flutter/phosphor_flutter.dart';
 
 import '../models/releve_prix.dart';
+import '../services/api_client.dart';
+import '../services/export_service.dart';
 import '../services/preferences_app.dart';
 import '../services/rafraichissement.dart';
 import '../services/releve_service.dart';
@@ -29,6 +31,38 @@ class ProfilScreen extends StatefulWidget {
 
 class _ProfilScreenState extends State<ProfilScreen> {
   bool _enDeconnexion = false;
+  bool _enExport = false;
+
+  /// Télécharge l'export CSV puis ouvre la feuille de partage (Android)
+  /// ou le téléchargement (web). Un seul export à la fois.
+  Future<void> _exporterReleves() async {
+    if (_enExport) {
+      return;
+    }
+    setState(() => _enExport = true);
+    final messager = ScaffoldMessenger.of(context);
+    try {
+      final nom = await ExportService.exporterReleves();
+      messager.showSnackBar(
+        SnackBar(content: Text('Export prêt : $nom')),
+      );
+    } on ApiException catch (e) {
+      messager.showSnackBar(
+        SnackBar(content: Text('Export impossible : ${e.message}')),
+      );
+    } catch (_) {
+      messager.showSnackBar(
+        const SnackBar(
+          content: Text('Export impossible : le fichier n’a pas pu être '
+              'partagé. Réessayez.'),
+        ),
+      );
+    } finally {
+      if (mounted) {
+        setState(() => _enExport = false);
+      }
+    }
+  }
 
   Future<void> _deconnecter() async {
     if (_enDeconnexion) {
@@ -367,6 +401,19 @@ class _ProfilScreenState extends State<ProfilScreen> {
                 },
               ),
             ),
+            const SizedBox(height: 8),
+            MsCascade(
+              index: 6,
+              child: _ActionTile(
+                icone: PhosphorIconsRegular.fileCsv,
+                titre: 'Exporter les relevés (CSV)',
+                sousTitre: _enExport
+                    ? 'Préparation du fichier…'
+                    : 'Tous les relevés · ouvrable dans Excel',
+                enCours: _enExport,
+                onTap: _exporterReleves,
+              ),
+            ),
           ],
           const SizedBox(height: AppSpacing.lg),
           OutlinedButton.icon(
@@ -401,12 +448,16 @@ class _ActionTile extends StatelessWidget {
     required this.titre,
     required this.sousTitre,
     required this.onTap,
+    this.enCours = false,
   });
 
   final IconData icone;
   final String titre;
   final String sousTitre;
   final VoidCallback onTap;
+
+  /// Action en cours : la tuile est désactivée et affiche un indicateur.
+  final bool enCours;
 
   @override
   Widget build(BuildContext context) {
@@ -418,7 +469,7 @@ class _ActionTile extends StatelessWidget {
       borderRadius: BorderRadius.circular(14),
       child: InkWell(
         borderRadius: BorderRadius.circular(14),
-        onTap: onTap,
+        onTap: enCours ? null : onTap,
         child: Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(14),
@@ -461,7 +512,18 @@ class _ActionTile extends StatelessWidget {
                   ],
                 ),
               ),
-              const Icon(PhosphorIconsRegular.caretRight, color: AppColors.textMuted),
+              if (enCours)
+                const SizedBox(
+                  width: 18,
+                  height: 18,
+                  child: CircularProgressIndicator(
+                    strokeWidth: 2,
+                    semanticsLabel: 'Export en cours',
+                  ),
+                )
+              else
+                const Icon(PhosphorIconsRegular.caretRight,
+                    color: AppColors.textMuted),
             ],
           ),
         ),

@@ -55,7 +55,7 @@ saisis sur le terrain par des contributeurs pour que chacun puisse savoir, en un
 |---|---|
 | **Tout le monde** (sans compte) | Comparer le prix d'un produit entre les marchés (écarts en %), suivre son évolution (graphiques moyenne / min / max), consulter les marchés, leur emplacement sur la carte et les chiffres de la plateforme. |
 | **Contributeurs** | Créer un compte, saisir un relevé (produit, marché, prix, date), consulter l'historique de ses relevés et leur statut (valide, signalé, obsolète). |
-| **Administrateur** | Gérer marchés et produits (créer, modifier, désactiver, réactiver, **fusionner les doublons**, supprimer ce qui n'a aucun relevé), **placer chaque marché sur la carte**, traiter les signalements, exporter les relevés en CSV. |
+| **Administrateur** | Gérer marchés et produits (créer, modifier, désactiver, réactiver, **fusionner les doublons**, supprimer ce qui n'a aucun relevé), **placer chaque marché sur la carte**, traiter les signalements, **exporter les relevés en CSV** (Profil → Administration). |
 | **Assistant IA** 🤖 | Répond en langage naturel (« Où acheter le riz le moins cher ? », « Le marché le plus proche de moi ? ») à partir des **vraies données** de la plateforme, jamais inventées. Peut utiliser la position de l'utilisateur, uniquement s'il la partage. |
 
 ### Règles métier
@@ -198,7 +198,7 @@ flutter run --dart-define=API_URL=https://mon-serveur.exemple/api
 
 ## 📲 Installer l'application
 
-Téléchargez **`MarketScope-1.0.0.apk`** depuis la
+Téléchargez **`MarketScope-1.0.1.apk`** depuis la
 [dernière release](https://github.com/Nicki24/comparateur-prix-marches/releases/latest),
 ouvrez-le sur votre téléphone Android (6.0 ou plus récent) et autorisez l'installation
 d'applications inconnues lorsque le système le demande.

@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
 
@@ -100,6 +101,25 @@ class ApiClient {
     );
   }
 
+  /// Télécharge un fichier (ex. export CSV) et renvoie ses octets bruts,
+  /// sans décodage JSON. Les erreurs (401, 403, réseau…) sont traitées
+  /// exactement comme pour les autres requêtes.
+  Future<Uint8List> telecharger(
+    String chemin, {
+    Duration timeout = const Duration(seconds: 60),
+  }) async {
+    final reponse = await _envoyer(
+      () => http.get(_uri(chemin), headers: _headers()),
+      timeout: timeout,
+    );
+    if (reponse.statusCode >= 200 && reponse.statusCode < 300) {
+      return reponse.bodyBytes;
+    }
+    // Statut d'erreur : _verifier lève toujours une ApiException.
+    _verifier(reponse, chemin);
+    throw ApiException(reponse.statusCode, 'Erreur serveur.');
+  }
+
   /// Exécute la requête et convertit les échecs réseau (serveur éteint,
   /// pas de connexion, délai dépassé) en [ApiException] lisible.
   Future<dynamic> _executer(
@@ -107,9 +127,16 @@ class ApiClient {
     required String chemin,
     Duration timeout = _timeout,
   }) async {
-    final http.Response reponse;
+    final reponse = await _envoyer(requete, timeout: timeout);
+    return _verifier(reponse, chemin);
+  }
+
+  Future<http.Response> _envoyer(
+    Future<http.Response> Function() requete, {
+    required Duration timeout,
+  }) async {
     try {
-      reponse = await requete().timeout(timeout);
+      return await requete().timeout(timeout);
     } on TimeoutException {
       throw const ApiException(
           0, 'Le serveur met trop de temps à répondre. Réessayez.');
@@ -117,7 +144,6 @@ class ApiClient {
       throw const ApiException(0,
           'Serveur injoignable. Vérifiez votre connexion internet puis réessayez.');
     }
-    return _verifier(reponse, chemin);
   }
 
   /// Un 401 sur /login ou /register signifie « mauvais identifiants » :
